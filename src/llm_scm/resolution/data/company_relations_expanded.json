@@ -1,0 +1,214 @@
+{
+  "relations": [
+    {
+      "parent_company_id": "cmp_002",
+      "child_company_id": "cmp_sub_014",
+      "relation_type": "subsidiary_of",
+      "confidence": 0.95
+    },
+    {
+      "parent_company_id": "cmp_002",
+      "child_company_id": "cmp_sub_015",
+      "relation_type": "subsidiary_of",
+      "confidence": 0.95
+    },
+    {
+      "parent_company_id": "cmp_002",
+      "child_company_id": "cmp_sub_016",
+      "relation_type": "subsidiary_of",
+      "confidence": 0.95
+    },
+    {
+      "parent_company_id": "cmp_002",
+      "child_company_id": "cmp_sub_017",
+      "relation_type": "subsidiary_of",
+      "confidence": 0.95
+    },
+    {
+      "parent_company_id": "cmp_002",
+      "child_company_id": "cmp_sub_018",
+      "relation_type": "subsidiary_of",
+      "confidence": 0.95
+    },
+    {
+      "parent_company_id": "cmp_010",
+      "child_company_id": "cmp_sub_025",
+      "relation_type": "subsidiary_of",
+      "confidence": 0.8
+    },
+    {
+      "parent_company_id": "cmp_018",
+      "child_company_id": "cmp_sub_024",
+      "relation_type": "subsidiary_of",
+      "confidence": 0.95
+    },
+    {
+      "parent_company_id": "cmp_019",
+      "child_company_id": "cmp_sub_001",
+      "relation_type": "subsidiary_of",
+      "confidence": 0.95
+    },
+    {
+      "parent_company_id": "cmp_019",
+      "child_company_id": "cmp_sub_002",
+      "relation_type": "subsidiary_of",
+      "confidence": 0.95
+    },
+    {
+      "parent_company_id": "cmp_019",
+      "child_company_id": "cmp_sub_003",
+      "relation_type": "subsidiary_of",
+      "confidence": 0.95
+    },
+    {
+      "parent_company_id": "cmp_019",
+      "child_company_id": "cmp_sub_004",
+      "relation_type": "subsidiary_of",
+      "confidence": 0.95
+    },
+    {
+      "parent_company_id": "cmp_019",
+      "child_company_id": "cmp_sub_005",
+      "relation_type": "subsidiary_of",
+      "confidence": 0.95
+    },
+    {
+      "parent_company_id": "cmp_019",
+      "child_company_id": "cmp_sub_006",
+      "relation_type": "subsidiary_of",
+      "confidence": 0.95
+    },
+    {
+      "parent_company_id": "cmp_025",
+      "child_company_id": "cmp_sub_007",
+      "relation_type": "subsidiary_of",
+      "confidence": 0.95
+    },
+    {
+      "parent_company_id": "cmp_025",
+      "child_company_id": "cmp_sub_008",
+      "relation_type": "subsidiary_of",
+      "confidence": 0.8
+    },
+    {
+      "parent_company_id": "cmp_025",
+      "child_company_id": "cmp_sub_009",
+      "relation_type": "subsidiary_of",
+      "confidence": 0.8
+    },
+    {
+      "parent_company_id": "cmp_025",
+      "child_company_id": "cmp_sub_010",
+      "relation_type": "subsidiary_of",
+      "confidence": 0.8
+    },
+    {
+      "parent_company_id": "cmp_025",
+      "child_company_id": "cmp_sub_011",
+      "relation_type": "subsidiary_of",
+      "confidence": 0.8
+    },
+    {
+      "parent_company_id": "cmp_025",
+      "child_company_id": "cmp_sub_012",
+      "relation_type": "subsidiary_of",
+      "confidence": 0.8
+    },
+    {
+      "parent_company_id": "cmp_025",
+      "child_company_id": "cmp_sub_013",
+      "relation_type": "subsidiary_of",
+      "confidence": 0.8
+    },
+    {
+      "parent_company_id": "cmp_026",
+      "child_company_id": "cmp_sub_019",
+      "relation_type": "subsidiary_of",
+      "confidence": 0.95
+    },
+    {
+      "parent_company_id": "cmp_026",
+      "child_company_id": "cmp_sub_020",
+      "relation_type": "subsidiary_of",
+      "confidence": 0.95
+    },
+    {
+      "parent_company_id": "cmp_026",
+      "child_company_id": "cmp_sub_021",
+      "relation_type": "subsidiary_of",
+      "confidence": 0.95
+    },
+    {
+      "parent_company_id": "cmp_026",
+      "child_company_id": "cmp_sub_022",
+      "relation_type": "subsidiary_of",
+      "confidence": 0.95
+    },
+    {
+      "parent_company_id": "cmp_026",
+      "child_company_id": "cmp_sub_023",
+      "relation_type": "subsidiary_of",
+      "confidence": 0.95
+    },
+    {
+      "parent_company_id": "cmp_ext_030",
+      "child_company_id": "cmp_ext_031",
+      "relation_type": "subsidiary_of",
+      "confidence": 0.8
+    },
+    {
+      "parent_company_id": "cmp_ext_030",
+      "child_company_id": "cmp_ext_032",
+      "relation_type": "subsidiary_of",
+      "confidence": 0.8
+    },
+    {
+      "parent_company_id": "cmp_025",
+      "child_company_id": "cmp_sub_026",
+      "relation_type": "subsidiary_of",
+      "confidence": 0.8
+    },
+    {
+      "parent_company_id": "cmp_001",
+      "child_company_id": "cmp_sub_027",
+      "relation_type": "subsidiary_of",
+      "confidence": 0.8
+    },
+    {
+      "parent_company_id": "cmp_008",
+      "child_company_id": "cmp_sub_028",
+      "relation_type": "subsidiary_of",
+      "confidence": 0.8
+    },
+    {
+      "parent_company_id": "cmp_010",
+      "child_company_id": "cmp_sub_029",
+      "relation_type": "subsidiary_of",
+      "confidence": 0.8
+    },
+    {
+      "parent_company_id": "cmp_028",
+      "child_company_id": "cmp_sub_030",
+      "relation_type": "subsidiary_of",
+      "confidence": 0.8
+    },
+    {
+      "parent_company_id": "cmp_027",
+      "child_company_id": "cmp_sub_031",
+      "relation_type": "subsidiary_of",
+      "confidence": 0.8
+    },
+    {
+      "parent_company_id": "cmp_ext_019",
+      "child_company_id": "cmp_sub_032",
+      "relation_type": "subsidiary_of",
+      "confidence": 0.8
+    },
+    {
+      "parent_company_id": "cmp_006",
+      "child_company_id": "cmp_sub_033",
+      "relation_type": "subsidiary_of",
+      "confidence": 0.8
+    }
+  ]
+}

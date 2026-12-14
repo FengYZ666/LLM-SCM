@@ -1,0 +1,230 @@
+{
+  "packages": [
+    {
+      "package_id": "pkg_atl",
+      "analysis_node_id": "cmp_ext_003",
+      "analysis_node_name": "Amperex Technology Limited",
+      "group_aliases": [
+        "ATL",
+        "宁德新能源",
+        "宁德新能源科技有限公司",
+        "新能源科技",
+        "新能源科技及其子公司",
+        "东莞新能源",
+        "东莞新能源电子"
+      ],
+      "legal_entities": [
+        "Amperex Technology Limited"
+      ],
+      "alias_to_entity": {}
+    },
+    {
+      "package_id": "pkg_huawei",
+      "analysis_node_id": "cmp_ext_035",
+      "analysis_node_name": "深圳华为通信技术有限公司",
+      "group_aliases": [
+        "华为"
+      ],
+      "legal_entities": [
+        "深圳华为通信技术有限公司"
+      ],
+      "alias_to_entity": {
+        "华为公司": "深圳华为通信技术有限公司",
+        "深圳华为通信技术有限公司": "深圳华为通信技术有限公司"
+      }
+    },
+    {
+      "package_id": "pkg_brunp",
+      "analysis_node_id": "cmp_ext_030",
+      "analysis_node_name": "邦普循环",
+      "group_aliases": [
+        "邦普",
+        "广东邦普",
+        "广东邦普及其子公司",
+        "广东邦普循环",
+        "广东邦普循环科技有限公司"
+      ],
+      "legal_entities": [
+        "邦普循环",
+        "宁波邦普循环科技有限公司",
+        "湖南邦普循环科技有限公司"
+      ],
+      "alias_to_entity": {}
+    },
+    {
+      "package_id": "pkg_pride",
+      "analysis_node_id": "cmp_ext_033",
+      "analysis_node_name": "北京普莱德新能源电池科技有限公司",
+      "group_aliases": [
+        "北京普莱德",
+        "普莱德新能源电池",
+        "普莱德"
+      ],
+      "legal_entities": [
+        "北京普莱德新能源电池科技有限公司"
+      ],
+      "alias_to_entity": {
+        "普莱德": "北京普莱德新能源电池科技有限公司"
+      }
+    },
+    {
+      "package_id": "pkg_shanghai_times",
+      "analysis_node_id": "cmp_ext_034",
+      "analysis_node_name": "上海时代新能源科技有限公司",
+      "group_aliases": [
+        "上海时代新能源",
+        "上海时代新能源科技",
+        "上海时代"
+      ],
+      "legal_entities": [
+        "上海时代新能源科技有限公司"
+      ],
+      "alias_to_entity": {
+        "上海时代新能源科技有限公司": "上海时代新能源科技有限公司",
+        "上海时代": "上海时代新能源科技有限公司"
+      }
+    },
+    {
+      "package_id": "pkg_ganfeng",
+      "analysis_node_id": "cmp_002",
+      "analysis_node_name": "江西赣锋锂业集团股份有限公司",
+      "group_aliases": [
+        "奉新赣锋",
+        "赣锋",
+        "赣锋锂业",
+        "赣锋集团"
+      ],
+      "legal_entities": [
+        "江西赣锋锂业集团股份有限公司",
+        "宁都县赣锋锂业有限公司",
+        "新余赣锋有机锂有限公司",
+        "江西赣锋电池科技有限公司",
+        "江西赣锋锂电科技有限公司",
+        "江西赣锋循环科技有限公司"
+      ],
+      "alias_to_entity": {
+        "赣锋电池": "江西赣锋电池科技有限公司",
+        "赣锋循环": "江西赣锋循环科技有限公司",
+        "宁都赣锋": "宁都县赣锋锂业有限公司"
+      }
+    },
+    {
+      "package_id": "pkg_yuneng",
+      "analysis_node_id": "cmp_014",
+      "analysis_node_name": "湖南裕能新能源电池材料股份有限公司",
+      "group_aliases": [
+        "裕能",
+        "湖南裕能及其子公司",
+        "四川裕能",
+        "贵州裕能",
+        "云南裕能"
+      ],
+      "legal_entities": [
+        "湖南裕能新能源电池材料股份有限公司"
+      ],
+      "alias_to_entity": {}
+    },
+    {
+      "package_id": "pkg_huayou",
+      "analysis_node_id": "cmp_010",
+      "analysis_node_name": "浙江华友钴业股份有限公司",
+      "group_aliases": [
+        "华友",
+        "浙江华友",
+        "华友进出口",
+        "华友香港"
+      ],
+      "legal_entities": [
+        "浙江华友钴业股份有限公司",
+        "衢州华友钴新材料有限公司"
+      ],
+      "alias_to_entity": {
+        "衢州华友钴新材料有限公司": "衢州华友钴新材料有限公司"
+      }
+    },
+    {
+      "package_id": "pkg_btr",
+      "analysis_node_id": "cmp_017",
+      "analysis_node_name": "贝特瑞新材料集团股份有限公司",
+      "group_aliases": [
+        "贝特瑞",
+        "天津贝特瑞",
+        "贝特瑞纳米"
+      ],
+      "legal_entities": [
+        "贝特瑞新材料集团股份有限公司"
+      ],
+      "alias_to_entity": {}
+    },
+    {
+      "package_id": "pkg_tianqi",
+      "analysis_node_id": "cmp_001",
+      "analysis_node_name": "天齐锂业股份有限公司",
+      "group_aliases": [
+        "天齐五矿",
+        "天齐",
+        "天齐锂业",
+        "天齐集团"
+      ],
+      "legal_entities": [
+        "天齐锂业股份有限公司"
+      ],
+      "alias_to_entity": {}
+    },
+    {
+      "package_id": "pkg_gotion",
+      "analysis_node_id": "cmp_028",
+      "analysis_node_name": "国轩高科股份有限公司",
+      "group_aliases": [
+        "合肥国轩",
+        "国轩"
+      ],
+      "legal_entities": [
+        "国轩高科股份有限公司",
+        "合肥国轩高科动力能源有限公司"
+      ],
+      "alias_to_entity": {
+        "合肥国轩高科动力能源有限公司": "合肥国轩高科动力能源有限公司"
+      }
+    },
+    {
+      "package_id": "pkg_catl_times",
+      "analysis_node_id": "cmp_025",
+      "analysis_node_name": "宁德时代新能源科技股份有限公司",
+      "group_aliases": [
+        "宁德时代及其子公司",
+        "宁德时代及其下属子公司",
+        "宁德时代下属子公司",
+        "宁德时代及其下属企业"
+      ],
+      "legal_entities": [
+        "宁德时代新能源科技股份有限公司",
+        "江苏时代新能源科技有限公司",
+        "青海时代新能源科技有限公司",
+        "时代上汽"
+      ],
+      "alias_to_entity": {
+        "江苏时代新能源科技有限公司": "江苏时代新能源科技有限公司",
+        "青海时代新能源科技有限公司": "青海时代新能源科技有限公司",
+        "青海时代新能源有限公司": "青海时代新能源科技有限公司",
+        "江苏时代": "江苏时代新能源科技有限公司"
+      }
+    },
+    {
+      "package_id": "pkg_byd",
+      "analysis_node_id": "cmp_026",
+      "analysis_node_name": "比亚迪股份有限公司",
+      "group_aliases": [
+        "比亚迪及下属公司"
+      ],
+      "legal_entities": [
+        "比亚迪股份有限公司",
+        "深圳比亚迪汽车工业有限公司"
+      ],
+      "alias_to_entity": {
+        "深圳比亚迪汽车": "深圳比亚迪汽车工业有限公司",
+        "比亚迪汽车": "深圳比亚迪汽车工业有限公司"
+      }
+    }
+  ]
+}

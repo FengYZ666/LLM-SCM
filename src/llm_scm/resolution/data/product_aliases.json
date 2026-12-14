@@ -1,0 +1,854 @@
+{
+  "schema_version": "v1",
+  "taxonomy_id": "li_battery_product_taxonomy_v5",
+  "aliases_by_product_id": {
+    "prd_lithium_ore_spodumene_concentrate": {
+      "canonical_name": "锂辉石精矿",
+      "scope": "lithium_core",
+      "aliases": [
+        "锂精矿",
+        "锂辉石粉",
+        "spodumene concentrate",
+        "spodumene",
+        "锂辉石精矿"
+      ]
+    },
+    "prd_lithium_ore_brine": {
+      "canonical_name": "盐湖卤水",
+      "scope": "lithium_core",
+      "aliases": [
+        "卤水",
+        "盐湖卤水",
+        "brine",
+        "lithium brine"
+      ]
+    },
+    "prd_lithium_ore_lepidolite": {
+      "canonical_name": "锂云母矿",
+      "scope": "lithium_core",
+      "aliases": [
+        "锂云母",
+        "锂云母矿",
+        "lepidolite"
+      ]
+    },
+    "prd_lithium_ore_petalite": {
+      "canonical_name": "透锂长石矿",
+      "scope": "lithium_core",
+      "aliases": [
+        "透锂长石",
+        "透锂长石矿",
+        "petalite"
+      ]
+    },
+    "prd_base_lithium_carbonate": {
+      "canonical_name": "碳酸锂",
+      "scope": "lithium_core",
+      "aliases": [
+        "碳酸锂",
+        "电池级碳酸锂",
+        "工业级碳酸锂",
+        "高纯碳酸锂",
+        "Li2CO3",
+        "Li₂CO₃",
+        "lithium carbonate"
+      ]
+    },
+    "prd_base_lithium_hydroxide": {
+      "canonical_name": "氢氧化锂",
+      "scope": "lithium_core",
+      "aliases": [
+        "氢氧化锂",
+        "LiOH",
+        "LiOH·H2O",
+        "LiOH·H₂O",
+        "lithium hydroxide"
+      ]
+    },
+    "prd_base_lithium_chloride": {
+      "canonical_name": "氯化锂",
+      "scope": "lithium_core",
+      "aliases": [
+        "氯化锂",
+        "无水氯化锂",
+        "LiCl",
+        "lithium chloride"
+      ]
+    },
+    "prd_base_lithium_fluoride": {
+      "canonical_name": "氟化锂",
+      "scope": "lithium_core",
+      "aliases": [
+        "氟化锂",
+        "LiF",
+        "lithium fluoride"
+      ]
+    },
+    "prd_base_lithium_metal": {
+      "canonical_name": "金属锂",
+      "scope": "lithium_core",
+      "aliases": [
+        "金属锂",
+        "锂金属",
+        "Li metal",
+        "lithium metal"
+      ]
+    },
+    "prd_precursor_ncm_hydroxide": {
+      "canonical_name": "三元前驱体（镍钴锰氢氧化物）",
+      "scope": "lithium_core",
+      "aliases": [
+        "三元前驱体",
+        "镍钴锰氢氧化物",
+        "NCM precursor",
+        "NCM前驱体",
+        "三元前驱体（镍钴锰氢氧化物）",
+        "NCM氢氧化物前驱体"
+      ]
+    },
+    "prd_precursor_fepo4": {
+      "canonical_name": "磷酸铁",
+      "scope": "lithium_core",
+      "aliases": [
+        "磷酸铁",
+        "FePO4",
+        "FePO₄",
+        "无水磷酸铁",
+        "LFP前驱体"
+      ]
+    },
+    "prd_cathode_ncm": {
+      "canonical_name": "镍钴锰酸锂（三元）",
+      "scope": "lithium_core",
+      "aliases": [
+        "镍钴锰酸锂",
+        "三元正极材料",
+        "三元材料",
+        "NCM",
+        "NCM111",
+        "NCM523",
+        "NCM622",
+        "NCM811",
+        "锂镍钴锰氧化物"
+      ]
+    },
+    "prd_cathode_nca": {
+      "canonical_name": "镍钴铝酸锂",
+      "scope": "lithium_core",
+      "aliases": [
+        "镍钴铝酸锂",
+        "NCA",
+        "NCA正极"
+      ]
+    },
+    "prd_cathode_lfp": {
+      "canonical_name": "磷酸铁锂",
+      "scope": "lithium_core",
+      "aliases": [
+        "磷酸铁锂",
+        "LFP",
+        "磷酸铁锂正极材料",
+        "磷酸铁锂产品",
+        "纳米磷酸铁锂",
+        "特殊定制化磷酸铁锂产品",
+        "磷酸铁锂材料"
+      ]
+    },
+    "prd_cathode_lmfp": {
+      "canonical_name": "磷酸锰铁锂",
+      "scope": "lithium_core",
+      "aliases": [
+        "磷酸锰铁锂",
+        "LMFP",
+        "锰铁磷酸锂"
+      ]
+    },
+    "prd_cathode_lco": {
+      "canonical_name": "钴酸锂",
+      "scope": "lithium_core",
+      "aliases": [
+        "钴酸锂",
+        "LCO"
+      ]
+    },
+    "prd_cathode_lmo": {
+      "canonical_name": "锰酸锂",
+      "scope": "lithium_core",
+      "aliases": [
+        "锰酸锂",
+        "LMO"
+      ]
+    },
+    "prd_anode_natural_graphite": {
+      "canonical_name": "天然石墨",
+      "scope": "lithium_core",
+      "aliases": [
+        "天然石墨",
+        "石墨",
+        "天然石墨负极",
+        "natural graphite"
+      ]
+    },
+    "prd_anode_artificial_graphite": {
+      "canonical_name": "人造石墨",
+      "scope": "lithium_core",
+      "aliases": [
+        "人造石墨",
+        "人造石墨负极",
+        "artificial graphite"
+      ]
+    },
+    "prd_anode_silicon_based": {
+      "canonical_name": "硅基负极",
+      "scope": "lithium_core",
+      "aliases": [
+        "硅基负极",
+        "硅碳负极",
+        "硅氧负极",
+        "硅氧产品",
+        "Si/SiOx anode",
+        "SiOx anode",
+        "silicon anode"
+      ]
+    },
+    "prd_anode_mcmb": {
+      "canonical_name": "中间相碳微球",
+      "scope": "lithium_core",
+      "aliases": [
+        "中间相碳微球",
+        "中间相碳微珠",
+        "MCMB"
+      ]
+    },
+    "prd_anode_hard_carbon": {
+      "canonical_name": "硬碳",
+      "scope": "lithium_core",
+      "aliases": [
+        "硬碳",
+        "硬碳负极",
+        "硬碳负极材料",
+        "hard carbon"
+      ]
+    },
+    "prd_separator_wet": {
+      "canonical_name": "湿法隔膜",
+      "scope": "lithium_core",
+      "aliases": [
+        "湿法隔膜",
+        "Wet-process PE separator",
+        "wet separator"
+      ]
+    },
+    "prd_separator_dry": {
+      "canonical_name": "干法隔膜",
+      "scope": "lithium_core",
+      "aliases": [
+        "干法隔膜",
+        "Dry-process PP separator",
+        "dry separator"
+      ]
+    },
+    "prd_separator_coated": {
+      "canonical_name": "涂覆隔膜",
+      "scope": "lithium_core",
+      "aliases": [
+        "涂覆隔膜",
+        "涂层隔膜",
+        "Coated separator",
+        "锂电池隔膜",
+        "锂离子电池隔膜"
+      ]
+    },
+    "prd_electrolyte_finished": {
+      "canonical_name": "电解液（成品）",
+      "scope": "lithium_core",
+      "aliases": [
+        "电解液",
+        "电池电解液",
+        "锂离子电池电解液",
+        "动力电解液",
+        "Electrolyte"
+      ]
+    },
+    "prd_electrolyte_lif6": {
+      "canonical_name": "六氟磷酸锂",
+      "scope": "lithium_core",
+      "aliases": [
+        "六氟磷酸锂",
+        "LiPF6",
+        "LiPF₆"
+      ]
+    },
+    "prd_electrolyte_lifsi": {
+      "canonical_name": "双氟磺酰亚胺锂",
+      "scope": "lithium_core",
+      "aliases": [
+        "双氟磺酰亚胺锂",
+        "LiFSI"
+      ]
+    },
+    "prd_electrolyte_ec": {
+      "canonical_name": "碳酸乙烯酯",
+      "scope": "lithium_core",
+      "aliases": [
+        "碳酸乙烯酯",
+        "EC",
+        "ethylene carbonate"
+      ]
+    },
+    "prd_electrolyte_dmc": {
+      "canonical_name": "碳酸二甲酯",
+      "scope": "lithium_core",
+      "aliases": [
+        "碳酸二甲酯",
+        "DMC",
+        "dimethyl carbonate"
+      ]
+    },
+    "prd_electrolyte_additives_vc_fec": {
+      "canonical_name": "VC/FEC添加剂",
+      "scope": "lithium_core",
+      "aliases": [
+        "VC/FEC添加剂",
+        "VC/FEC复配添加剂",
+        "成膜添加剂",
+        "VC/FEC添加剂包"
+      ]
+    },
+    "prd_aux_copper_foil": {
+      "canonical_name": "铜箔",
+      "scope": "lithium_core",
+      "aliases": [
+        "铜箔",
+        "Cu foil",
+        "copper foil",
+        "负极集流体"
+      ]
+    },
+    "prd_aux_aluminum_foil": {
+      "canonical_name": "铝箔",
+      "scope": "lithium_core",
+      "aliases": [
+        "铝箔",
+        "Al foil",
+        "aluminum foil",
+        "正极集流体"
+      ]
+    },
+    "prd_aux_conductive_agent": {
+      "canonical_name": "导电剂",
+      "scope": "lithium_core",
+      "aliases": [
+        "导电剂",
+        "conductive agent"
+      ]
+    },
+    "prd_aux_binder": {
+      "canonical_name": "粘结剂",
+      "scope": "lithium_core",
+      "aliases": [
+        "粘结剂",
+        "binder"
+      ]
+    },
+    "prd_aux_al_plastic_film": {
+      "canonical_name": "铝塑膜",
+      "scope": "lithium_core",
+      "aliases": [
+        "铝塑膜",
+        "铝塑包装膜",
+        "Al-plastic film"
+      ]
+    },
+    "prd_aux_cell_casing": {
+      "canonical_name": "结构件/壳体",
+      "scope": "lithium_core",
+      "aliases": [
+        "结构件",
+        "壳体",
+        "结构件/壳体",
+        "Cell casing",
+        "方壳",
+        "钢壳",
+        "铝壳"
+      ]
+    },
+    "prd_aux_tab_busbar": {
+      "canonical_name": "极耳/连接片",
+      "scope": "lithium_core",
+      "aliases": [
+        "极耳",
+        "连接片",
+        "极耳/连接片",
+        "tab",
+        "busbar",
+        "汇流排"
+      ]
+    },
+    "prd_cell_prismatic": {
+      "canonical_name": "方形电池",
+      "scope": "lithium_core",
+      "aliases": [
+        "方形电池",
+        "Prismatic cell",
+        "方壳电池"
+      ]
+    },
+    "prd_cell_cylindrical": {
+      "canonical_name": "圆柱电池",
+      "scope": "lithium_core",
+      "aliases": [
+        "圆柱电池",
+        "Cylindrical cell",
+        "4680",
+        "圆柱型电池"
+      ]
+    },
+    "prd_cell_pouch": {
+      "canonical_name": "软包电池",
+      "scope": "lithium_core",
+      "aliases": [
+        "软包电池",
+        "Pouch cell",
+        "软包型电池"
+      ]
+    },
+    "prd_module": {
+      "canonical_name": "电池模组",
+      "scope": "lithium_core",
+      "aliases": [
+        "电池模组",
+        "Battery module",
+        "模组"
+      ]
+    },
+    "prd_pack": {
+      "canonical_name": "电池包/PACK",
+      "scope": "lithium_core",
+      "aliases": [
+        "电池包",
+        "PACK",
+        "Battery pack",
+        "电池包/PACK"
+      ]
+    },
+    "prd_bms": {
+      "canonical_name": "BMS电池管理系统",
+      "scope": "lithium_core",
+      "aliases": [
+        "BMS",
+        "电池管理系统",
+        "BMS电池管理系统"
+      ]
+    },
+    "prd_cell_generic": {
+      "canonical_name": "电芯",
+      "scope": "lithium_core",
+      "aliases": [
+        "电芯",
+        "电池芯",
+        "锂离子电池电芯",
+        "动力电池电芯"
+      ]
+    },
+    "prd_battery_system": {
+      "canonical_name": "动力电池系统",
+      "scope": "lithium_core",
+      "aliases": [
+        "动力电池系统",
+        "动力电池",
+        "电池系统"
+      ]
+    },
+    "prd_separator_base_film": {
+      "canonical_name": "隔膜基膜/原膜",
+      "scope": "lithium_core",
+      "aliases": [
+        "原膜",
+        "基膜",
+        "隔膜基膜",
+        "隔膜原膜",
+        "隔膜基膜/原膜"
+      ]
+    },
+    "prd_cobalt_tetroxide": {
+      "canonical_name": "四氧化三钴",
+      "scope": "lithium_core",
+      "aliases": [
+        "四氧化三钴",
+        "Co3O4",
+        "Co₃O₄",
+        "氧化钴"
+      ]
+    },
+    "prd_nickel_sulfate": {
+      "canonical_name": "硫酸镍",
+      "scope": "lithium_core",
+      "aliases": [
+        "硫酸镍",
+        "NiSO4",
+        "NiSO₄",
+        "镍盐"
+      ]
+    },
+    "prd_cobalt_sulfate": {
+      "canonical_name": "硫酸钴",
+      "scope": "lithium_core",
+      "aliases": [
+        "硫酸钴",
+        "CoSO4",
+        "CoSO₄",
+        "钴盐"
+      ]
+    },
+    "prd_cobalt_hydroxide": {
+      "canonical_name": "氢氧化钴",
+      "scope": "lithium_core",
+      "aliases": [
+        "氢氧化钴",
+        "Co(OH)2",
+        "Co(OH)₂",
+        "钴氢氧化物"
+      ]
+    },
+    "prd_other": {
+      "canonical_name": "其他",
+      "scope": "other",
+      "aliases": [
+        "其他",
+        "其他产品",
+        "非锂电产品",
+        "设备",
+        "原材料",
+        "材料",
+        "货物",
+        "商品",
+        "电力",
+        "煤炭",
+        "工业盐",
+        "食盐",
+        "钾肥",
+        "偏光片",
+        "烟标",
+        "烟膜",
+        "无菌包装",
+        "手机部件及组装服务",
+        "改性沥青产品或专业沥青加工服务",
+        "高压开关设备",
+        "纸张",
+        "中纤板",
+        "聚丙烯",
+        "卡波姆树脂",
+        "石墨化加工",
+        "委外加工",
+        "加工服务"
+      ]
+    },
+    "prd_precursor_ncm_carbonate": {
+      "canonical_name": "三元前驱体（镍钴锰碳酸盐）",
+      "scope": "lithium_core",
+      "aliases": [
+        "三元前驱体（镍钴锰碳酸盐）",
+        "NCM碳酸盐前驱体",
+        "镍钴锰碳酸盐"
+      ]
+    },
+    "prd_precursor_ferrous_oxalate": {
+      "canonical_name": "草酸亚铁",
+      "scope": "lithium_core",
+      "aliases": [
+        "草酸亚铁",
+        "FeC2O4",
+        "FeC2O4·2H2O",
+        "FeC₂O₄",
+        "ferrous oxalate"
+      ]
+    },
+    "prd_precursor_mnfephosphate": {
+      "canonical_name": "磷酸锰铁前驱体",
+      "scope": "lithium_core",
+      "aliases": [
+        "磷酸锰铁前驱体",
+        "LMFP前驱体",
+        "磷酸锰铁锂前驱体"
+      ]
+    },
+    "prd_nickel_hydroxide": {
+      "canonical_name": "氢氧化镍",
+      "scope": "lithium_core",
+      "aliases": [
+        "氢氧化镍",
+        "Ni(OH)2",
+        "Ni(OH)₂",
+        "nickel hydroxide"
+      ]
+    },
+    "prd_manganese_sulfate": {
+      "canonical_name": "硫酸锰",
+      "scope": "lithium_core",
+      "aliases": [
+        "硫酸锰",
+        "MnSO4",
+        "MnSO₄",
+        "锰盐"
+      ]
+    },
+    "prd_electrolyte_litfsi": {
+      "canonical_name": "双三氟甲基磺酰亚胺锂",
+      "scope": "lithium_core",
+      "aliases": [
+        "双三氟甲基磺酰亚胺锂",
+        "LiTFSI"
+      ]
+    },
+    "prd_electrolyte_libob": {
+      "canonical_name": "双草酸硼酸锂",
+      "scope": "lithium_core",
+      "aliases": [
+        "双草酸硼酸锂",
+        "LiBOB"
+      ]
+    },
+    "prd_electrolyte_lidfob": {
+      "canonical_name": "二氟草酸硼酸锂",
+      "scope": "lithium_core",
+      "aliases": [
+        "二氟草酸硼酸锂",
+        "LiDFOB"
+      ]
+    },
+    "prd_electrolyte_emc": {
+      "canonical_name": "碳酸甲乙酯",
+      "scope": "lithium_core",
+      "aliases": [
+        "碳酸甲乙酯",
+        "EMC",
+        "ethyl methyl carbonate"
+      ]
+    },
+    "prd_electrolyte_dec": {
+      "canonical_name": "碳酸二乙酯",
+      "scope": "lithium_core",
+      "aliases": [
+        "碳酸二乙酯",
+        "DEC",
+        "diethyl carbonate"
+      ]
+    },
+    "prd_electrolyte_pc": {
+      "canonical_name": "碳酸丙烯酯",
+      "scope": "lithium_core",
+      "aliases": [
+        "碳酸丙烯酯",
+        "PC",
+        "propylene carbonate"
+      ]
+    },
+    "prd_electrolyte_vc": {
+      "canonical_name": "碳酸亚乙烯酯",
+      "scope": "lithium_core",
+      "aliases": [
+        "碳酸亚乙烯酯",
+        "VC",
+        "vinylene carbonate"
+      ]
+    },
+    "prd_electrolyte_fec": {
+      "canonical_name": "氟代碳酸乙烯酯",
+      "scope": "lithium_core",
+      "aliases": [
+        "氟代碳酸乙烯酯",
+        "FEC",
+        "fluoroethylene carbonate"
+      ]
+    },
+    "prd_aux_conductive_carbon_black": {
+      "canonical_name": "炭黑导电剂",
+      "scope": "lithium_core",
+      "aliases": [
+        "炭黑导电剂",
+        "导电炭黑",
+        "Super P",
+        "Super-P",
+        "carbon black",
+        "acetylene black",
+        "乙炔黑"
+      ]
+    },
+    "prd_aux_conductive_cnt": {
+      "canonical_name": "碳纳米管",
+      "scope": "lithium_core",
+      "aliases": [
+        "碳纳米管",
+        "CNT",
+        "carbon nanotube",
+        "纳米碳管"
+      ]
+    },
+    "prd_aux_binder_pvdf": {
+      "canonical_name": "PVDF粘结剂",
+      "scope": "lithium_core",
+      "aliases": [
+        "PVDF",
+        "聚偏二氟乙烯",
+        "polyvinylidene fluoride",
+        "PVDF粘结剂"
+      ]
+    },
+    "prd_aux_binder_sbr_cmc": {
+      "canonical_name": "SBR/CMC粘结剂",
+      "scope": "lithium_core",
+      "aliases": [
+        "SBR",
+        "CMC",
+        "丁苯橡胶",
+        "羧甲基纤维素钠",
+        "水系粘结剂"
+      ]
+    },
+    "prd_aux_nmp": {
+      "canonical_name": "NMP溶剂",
+      "scope": "lithium_core",
+      "aliases": [
+        "NMP",
+        "N-甲基吡咯烷酮",
+        "N-methyl-2-pyrrolidone"
+      ]
+    },
+    "prd_recycling_waste_battery": {
+      "canonical_name": "废旧电池",
+      "scope": "lithium_core",
+      "aliases": [
+        "废旧电池",
+        "废电池",
+        "退役电池",
+        "废旧动力电池",
+        "废旧锂电池"
+      ]
+    },
+    "prd_recycling_black_mass": {
+      "canonical_name": "电池黑粉",
+      "scope": "lithium_core",
+      "aliases": [
+        "电池黑粉",
+        "黑粉",
+        "black mass"
+      ]
+    },
+    "prd_recycling_scrap_material": {
+      "canonical_name": "废旧料/再生料",
+      "scope": "lithium_core",
+      "aliases": [
+        "废旧料",
+        "再生料",
+        "边角料",
+        "回收料",
+        "废料"
+      ]
+    },
+    "prd_metal_nickel": {
+      "canonical_name": "金属镍",
+      "scope": "lithium_core",
+      "aliases": [
+        "金属镍",
+        "纯镍",
+        "镍",
+        "纯度99.8%的镍",
+        "纯度 99.8%的镍",
+        "nickel metal"
+      ]
+    },
+    "prd_metal_cobalt": {
+      "canonical_name": "金属钴",
+      "scope": "lithium_core",
+      "aliases": [
+        "金属钴",
+        "钴",
+        "cobalt metal"
+      ]
+    },
+    "prd_metal_nickel_powder": {
+      "canonical_name": "镍粉",
+      "scope": "lithium_core",
+      "aliases": [
+        "镍粉",
+        "nickel powder"
+      ]
+    },
+    "prd_metal_cobalt_powder": {
+      "canonical_name": "钴粉",
+      "scope": "lithium_core",
+      "aliases": [
+        "钴粉",
+        "cobalt powder"
+      ]
+    },
+    "prd_metal_cobalt_concentrate": {
+      "canonical_name": "钴精矿",
+      "scope": "lithium_core",
+      "aliases": [
+        "钴精矿",
+        "钴精矿等",
+        "cobalt concentrate"
+      ]
+    },
+    "prd_metal_mhp": {
+      "canonical_name": "镍钴混合氢氧化物",
+      "scope": "lithium_core",
+      "aliases": [
+        "镍钴混合氢氧化物",
+        "含镍混合氢氧化沉淀物",
+        "Mixed Metal Hydroxide",
+        "混合金属氢氧化物",
+        "MHP"
+      ]
+    },
+    "prd_metal_msp": {
+      "canonical_name": "镍钴混合硫化物",
+      "scope": "lithium_core",
+      "aliases": [
+        "镍钴混合硫化物",
+        "镍、钴混合硫化精矿",
+        "硫化钴镍",
+        "MSP"
+      ]
+    },
+    "prd_phosphorus_phosphoric_acid": {
+      "canonical_name": "磷酸",
+      "scope": "lithium_core",
+      "aliases": [
+        "磷酸",
+        "磷酸铁锂所需的磷源",
+        "phosphoric acid"
+      ]
+    },
+    "prd_phosphorus_map": {
+      "canonical_name": "磷酸二氢铵",
+      "scope": "lithium_core",
+      "aliases": [
+        "磷酸二氢铵",
+        "MAP",
+        "monoammonium phosphate"
+      ]
+    },
+    "prd_phosphorus_dap": {
+      "canonical_name": "磷酸氢二铵",
+      "scope": "lithium_core",
+      "aliases": [
+        "磷酸氢二铵",
+        "磷酸二铵",
+        "DAP",
+        "diammonium phosphate"
+      ]
+    },
+    "prd_electrolyte_additives_other": {
+      "canonical_name": "电解液添加剂（其他）",
+      "scope": "lithium_core",
+      "aliases": [
+        "电解液添加剂",
+        "添加剂(AS系列)",
+        "添加剂AS系列"
+      ]
+    }
+  }
+}

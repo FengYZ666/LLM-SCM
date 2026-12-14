@@ -1,0 +1,36 @@
+# Default runnable configuration for the three-stage LLM-SCM workflow.
+# Command-line arguments override values in this file.
+
+[extraction]
+input_root = "data/chain_decompositioned"
+out_root = "output/full"
+batch_run_id = "full_2"
+model = "official-deepseek-v4-flash"
+fallback_model = "thu_minimax"
+concurrency = 100
+doc_concurrency = 5
+filter_runs = 2
+extract_runs = 2
+chunk_target_chars = 8000
+chunk_overlap_chars = 800
+resume = false
+disable_document_profile = false
+disable_consensus = false
+verbose = false
+timezone = "Asia/Shanghai"
+
+[resolution]
+input_batch = "output/full/full_2"
+out_root = "output/resolution/full"
+run_id = "full_2"
+enable_llm = true
+model = "official-deepseek-v4-flash"
+fallback_model = ["thu_minimax", "google/gemini-3-flash-preview"]
+llm_concurrency = 100
+company_fusion_batch_size = 100
+company_fusion_max_rounds = 5
+
+[network_build]
+input_run = "output/resolution/full/full_2"
+material_visualization_file = "relationships_network_material.html"
+core_visualization_file = "relationships_network_material_core_2.html"

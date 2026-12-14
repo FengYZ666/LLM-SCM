@@ -1,0 +1,6 @@
+{"doc_key":"sample-01","supplier":"示例甲锂盐有限公司","buyer":"示例乙正极有限公司","product":"碳酸锂","price":null,"volume":null,"time":"2022年","evidence":"2022年，示例乙正极有限公司向示例甲锂盐有限公司采购碳酸锂。"}
+{"doc_key":"sample-01","supplier":"示例甲锂盐有限公司","buyer":"示例乙正极有限公司","product":"碳酸锂","price":null,"volume":null,"time":"2023年","evidence":"2023年，示例甲锂盐有限公司继续向示例乙正极有限公司供应碳酸锂。"}
+{"doc_key":"sample-01","supplier":"示例甲锂盐有限公司","buyer":"示例丁电解液有限公司","product":"氟化锂","price":null,"volume":null,"time":"2023年至2024年","evidence":"2023年至2024年，示例甲锂盐有限公司向示例丁电解液有限公司供应氟化锂。"}
+{"doc_key":"sample-01","supplier":"示例乙正极有限公司","buyer":"示例丙电芯有限公司","product":"磷酸铁锂","price":null,"volume":null,"time":"2024年","evidence":"2024年，示例丙电芯有限公司向示例乙正极有限公司采购磷酸铁锂。"}
+{"doc_key":"sample-01","supplier":"示例丁电解液有限公司","buyer":"示例丙电芯有限公司","product":"电解液","price":null,"volume":null,"time":"2024年","evidence":"2024年，示例丁电解液有限公司向示例丙电芯有限公司供应电解液。"}
+{"doc_key":"sample-01","supplier":"示例丙电芯有限公司","buyer":"示例戊模组有限公司","product":"电芯","price":null,"volume":null,"time":null,"evidence":"示例丙电芯有限公司向示例戊模组有限公司供应电芯。"}

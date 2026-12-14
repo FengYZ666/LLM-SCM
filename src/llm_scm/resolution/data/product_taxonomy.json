@@ -1,0 +1,850 @@
+{
+  "schema_version": "v1",
+  "taxonomy_id": "li_battery_product_taxonomy_v5",
+  "scope_notes": {
+    "lithium_core": "锂电产业链主链及其紧密配套材料/部件，重点补强正极上游/前驱体、电解液体系、负极辅材/关键辅材",
+    "other": "非锂电主链或仅作为兜底归类"
+  },
+  "nodes": [
+    {
+      "product_id": "prd_lithium_ore_spodumene_concentrate",
+      "level1": "锂矿资源",
+      "level2": "锂辉石精矿",
+      "canonical_name": "锂辉石精矿",
+      "english_name": "Spodumene concentrate",
+      "description": "硬岩锂矿选矿产品，常见于澳洲、四川和江西矿源。",
+      "scope": "lithium_core",
+      "status": "canonical"
+    },
+    {
+      "product_id": "prd_lithium_ore_brine",
+      "level1": "锂矿资源",
+      "level2": "盐湖卤水",
+      "canonical_name": "盐湖卤水",
+      "english_name": "Brine",
+      "description": "盐湖提锂相关卤水资源，常见于青海、西藏及南美盐湖。",
+      "scope": "lithium_core",
+      "status": "canonical"
+    },
+    {
+      "product_id": "prd_lithium_ore_lepidolite",
+      "level1": "锂矿资源",
+      "level2": "锂云母矿",
+      "canonical_name": "锂云母矿",
+      "english_name": "Lepidolite",
+      "description": "锂云母资源及其矿石产品，宜春地区较常见。",
+      "scope": "lithium_core",
+      "status": "canonical"
+    },
+    {
+      "product_id": "prd_lithium_ore_petalite",
+      "level1": "锂矿资源",
+      "level2": "透锂长石矿",
+      "canonical_name": "透锂长石矿",
+      "english_name": "Petalite",
+      "description": "较少见的锂资源类型。",
+      "scope": "lithium_core",
+      "status": "canonical"
+    },
+    {
+      "product_id": "prd_base_lithium_carbonate",
+      "level1": "基础锂盐",
+      "level2": "碳酸锂",
+      "canonical_name": "碳酸锂",
+      "english_name": "Lithium carbonate",
+      "description": "LFP 路线的重要基础锂盐，常见电池级和工业级口径。",
+      "scope": "lithium_core",
+      "status": "canonical"
+    },
+    {
+      "product_id": "prd_base_lithium_hydroxide",
+      "level1": "基础锂盐",
+      "level2": "氢氧化锂",
+      "canonical_name": "氢氧化锂",
+      "english_name": "Lithium hydroxide monohydrate",
+      "description": "高镍三元路线的重要基础锂盐。",
+      "scope": "lithium_core",
+      "status": "canonical"
+    },
+    {
+      "product_id": "prd_base_lithium_chloride",
+      "level1": "基础锂盐",
+      "level2": "氯化锂",
+      "canonical_name": "氯化锂",
+      "english_name": "Lithium chloride",
+      "description": "锂盐中间品，也可用于金属锂等后续生产。",
+      "scope": "lithium_core",
+      "status": "canonical"
+    },
+    {
+      "product_id": "prd_base_lithium_fluoride",
+      "level1": "基础锂盐",
+      "level2": "氟化锂",
+      "canonical_name": "氟化锂",
+      "english_name": "Lithium fluoride",
+      "description": "电解质体系和其他锂电相关化学品中的基础原料。",
+      "scope": "lithium_core",
+      "status": "canonical"
+    },
+    {
+      "product_id": "prd_base_lithium_metal",
+      "level1": "基础锂盐",
+      "level2": "金属锂",
+      "canonical_name": "金属锂",
+      "english_name": "Lithium metal",
+      "description": "固态电池等方向的重要锂金属材料。",
+      "scope": "lithium_core",
+      "status": "canonical"
+    },
+    {
+      "product_id": "prd_precursor_ncm_hydroxide",
+      "level1": "正极上游/前驱体",
+      "level2": "三元前驱体（镍钴锰氢氧化物）",
+      "canonical_name": "三元前驱体（镍钴锰氢氧化物）",
+      "english_name": "NCM precursor",
+      "description": "三元正极前驱体核心叶子，覆盖镍钴锰氢氧化物类表述。",
+      "scope": "lithium_core",
+      "status": "canonical"
+    },
+    {
+      "product_id": "prd_precursor_fepo4",
+      "level1": "正极上游/前驱体",
+      "level2": "磷酸铁",
+      "canonical_name": "磷酸铁",
+      "english_name": "FePO4",
+      "description": "LFP 路线前驱体和铁源，覆盖磷酸铁及其相关表述。",
+      "scope": "lithium_core",
+      "status": "canonical"
+    },
+    {
+      "product_id": "prd_cathode_ncm",
+      "level1": "正极材料",
+      "level2": "镍钴锰酸锂（三元）",
+      "canonical_name": "镍钴锰酸锂（三元）",
+      "english_name": "NCM cathode",
+      "description": "三元正极材料，常见于中高端动力电池。",
+      "scope": "lithium_core",
+      "status": "canonical"
+    },
+    {
+      "product_id": "prd_cathode_nca",
+      "level1": "正极材料",
+      "level2": "镍钴铝酸锂",
+      "canonical_name": "镍钴铝酸锂",
+      "english_name": "NCA cathode",
+      "description": "镍钴铝路线正极材料，特斯拉路线常见。",
+      "scope": "lithium_core",
+      "status": "canonical"
+    },
+    {
+      "product_id": "prd_cathode_lfp",
+      "level1": "正极材料",
+      "level2": "磷酸铁锂",
+      "canonical_name": "磷酸铁锂",
+      "english_name": "LFP cathode",
+      "description": "LFP 路线核心正极材料。",
+      "scope": "lithium_core",
+      "status": "canonical"
+    },
+    {
+      "product_id": "prd_cathode_lmfp",
+      "level1": "正极材料",
+      "level2": "磷酸锰铁锂",
+      "canonical_name": "磷酸锰铁锂",
+      "english_name": "LMFP cathode",
+      "description": "LFP 升级路线，近年来的新方向。",
+      "scope": "lithium_core",
+      "status": "canonical"
+    },
+    {
+      "product_id": "prd_cathode_lco",
+      "level1": "正极材料",
+      "level2": "钴酸锂",
+      "canonical_name": "钴酸锂",
+      "english_name": "LCO cathode",
+      "description": "消费电子常见正极材料。",
+      "scope": "lithium_core",
+      "status": "canonical"
+    },
+    {
+      "product_id": "prd_cathode_lmo",
+      "level1": "正极材料",
+      "level2": "锰酸锂",
+      "canonical_name": "锰酸锂",
+      "english_name": "LMO cathode",
+      "description": "低成本路线正极材料，常见于电动工具和两轮车。",
+      "scope": "lithium_core",
+      "status": "canonical"
+    },
+    {
+      "product_id": "prd_anode_natural_graphite",
+      "level1": "负极材料",
+      "level2": "天然石墨",
+      "canonical_name": "天然石墨",
+      "english_name": "Natural graphite",
+      "description": "传统负极材料之一。",
+      "scope": "lithium_core",
+      "status": "canonical"
+    },
+    {
+      "product_id": "prd_anode_artificial_graphite",
+      "level1": "负极材料",
+      "level2": "人造石墨",
+      "canonical_name": "人造石墨",
+      "english_name": "Artificial graphite",
+      "description": "当前主流负极材料之一。",
+      "scope": "lithium_core",
+      "status": "canonical"
+    },
+    {
+      "product_id": "prd_anode_silicon_based",
+      "level1": "负极材料",
+      "level2": "硅基负极",
+      "canonical_name": "硅基负极",
+      "english_name": "Si/SiOx anode",
+      "description": "下一代高比容量负极方向，包含硅碳和硅氧等表述。",
+      "scope": "lithium_core",
+      "status": "canonical"
+    },
+    {
+      "product_id": "prd_anode_mcmb",
+      "level1": "负极材料",
+      "level2": "中间相碳微球",
+      "canonical_name": "中间相碳微球",
+      "english_name": "MCMB",
+      "description": "高端消费电子常见负极材料。",
+      "scope": "lithium_core",
+      "status": "canonical"
+    },
+    {
+      "product_id": "prd_anode_hard_carbon",
+      "level1": "负极材料",
+      "level2": "硬碳",
+      "canonical_name": "硬碳",
+      "english_name": "Hard carbon",
+      "description": "钠离子电池等方向的负极材料。",
+      "scope": "lithium_core",
+      "status": "canonical"
+    },
+    {
+      "product_id": "prd_separator_wet",
+      "level1": "隔膜",
+      "level2": "湿法隔膜",
+      "canonical_name": "湿法隔膜",
+      "english_name": "Wet-process PE separator",
+      "description": "主流锂电隔膜类型之一。",
+      "scope": "lithium_core",
+      "status": "canonical"
+    },
+    {
+      "product_id": "prd_separator_dry",
+      "level1": "隔膜",
+      "level2": "干法隔膜",
+      "canonical_name": "干法隔膜",
+      "english_name": "Dry-process PP separator",
+      "description": "另一类锂电隔膜工艺路线。",
+      "scope": "lithium_core",
+      "status": "canonical"
+    },
+    {
+      "product_id": "prd_separator_coated",
+      "level1": "隔膜",
+      "level2": "涂覆隔膜",
+      "canonical_name": "涂覆隔膜",
+      "english_name": "Coated separator",
+      "description": "在基膜上涂覆陶瓷或 PVDF 等材料的隔膜。",
+      "scope": "lithium_core",
+      "status": "canonical"
+    },
+    {
+      "product_id": "prd_electrolyte_finished",
+      "level1": "电解液体系",
+      "level2": "电解液（成品）",
+      "canonical_name": "电解液（成品）",
+      "english_name": "Electrolyte",
+      "description": "由溶质、溶剂和添加剂构成的成品电解液。",
+      "scope": "lithium_core",
+      "status": "canonical"
+    },
+    {
+      "product_id": "prd_electrolyte_lif6",
+      "level1": "电解液体系",
+      "level2": "六氟磷酸锂",
+      "canonical_name": "六氟磷酸锂",
+      "english_name": "LiPF6",
+      "description": "当前主流电解质盐。",
+      "scope": "lithium_core",
+      "status": "canonical"
+    },
+    {
+      "product_id": "prd_electrolyte_lifsi",
+      "level1": "电解液体系",
+      "level2": "双氟磺酰亚胺锂",
+      "canonical_name": "双氟磺酰亚胺锂",
+      "english_name": "LiFSI",
+      "description": "性能更优的新型电解质盐。",
+      "scope": "lithium_core",
+      "status": "canonical"
+    },
+    {
+      "product_id": "prd_electrolyte_ec",
+      "level1": "电解液体系",
+      "level2": "碳酸乙烯酯",
+      "canonical_name": "碳酸乙烯酯",
+      "english_name": "EC",
+      "description": "电解液中的主要溶剂之一。",
+      "scope": "lithium_core",
+      "status": "canonical"
+    },
+    {
+      "product_id": "prd_electrolyte_dmc",
+      "level1": "电解液体系",
+      "level2": "碳酸二甲酯",
+      "canonical_name": "碳酸二甲酯",
+      "english_name": "DMC",
+      "description": "电解液中的主要溶剂之一。",
+      "scope": "lithium_core",
+      "status": "canonical"
+    },
+    {
+      "product_id": "prd_electrolyte_additives_vc_fec",
+      "level1": "电解液体系",
+      "level2": "VC/FEC添加剂",
+      "canonical_name": "VC/FEC添加剂",
+      "english_name": "VC / FEC additives",
+      "description": "典型成膜添加剂复配包，保留 VC/FEC 等组合表述。",
+      "scope": "lithium_core",
+      "status": "canonical"
+    },
+    {
+      "product_id": "prd_aux_copper_foil",
+      "level1": "负极辅材/关键辅材",
+      "level2": "铜箔",
+      "canonical_name": "铜箔",
+      "english_name": "Cu foil",
+      "description": "负极集流体。",
+      "scope": "lithium_core",
+      "status": "canonical"
+    },
+    {
+      "product_id": "prd_aux_aluminum_foil",
+      "level1": "负极辅材/关键辅材",
+      "level2": "铝箔",
+      "canonical_name": "铝箔",
+      "english_name": "Al foil",
+      "description": "正极集流体。",
+      "scope": "lithium_core",
+      "status": "canonical"
+    },
+    {
+      "product_id": "prd_aux_conductive_agent",
+      "level1": "负极辅材/关键辅材",
+      "level2": "导电剂",
+      "canonical_name": "导电剂",
+      "english_name": "Conductive agent",
+      "description": "电极导电材料总称。",
+      "scope": "lithium_core",
+      "status": "canonical"
+    },
+    {
+      "product_id": "prd_aux_binder",
+      "level1": "负极辅材/关键辅材",
+      "level2": "粘结剂",
+      "canonical_name": "粘结剂",
+      "english_name": "Binder",
+      "description": "电极粘结材料总称。",
+      "scope": "lithium_core",
+      "status": "canonical"
+    },
+    {
+      "product_id": "prd_aux_al_plastic_film",
+      "level1": "负极辅材/关键辅材",
+      "level2": "铝塑膜",
+      "canonical_name": "铝塑膜",
+      "english_name": "Al-plastic film",
+      "description": "软包电池封装材料。",
+      "scope": "lithium_core",
+      "status": "canonical"
+    },
+    {
+      "product_id": "prd_aux_cell_casing",
+      "level1": "负极辅材/关键辅材",
+      "level2": "结构件/壳体",
+      "canonical_name": "结构件/壳体",
+      "english_name": "Cell casing",
+      "description": "方形铝壳、钢壳等电芯结构件。",
+      "scope": "lithium_core",
+      "status": "canonical"
+    },
+    {
+      "product_id": "prd_aux_tab_busbar",
+      "level1": "负极辅材/关键辅材",
+      "level2": "极耳/连接片",
+      "canonical_name": "极耳/连接片",
+      "english_name": "Tab / busbar",
+      "description": "电芯内外部导电连接部件。",
+      "scope": "lithium_core",
+      "status": "canonical"
+    },
+    {
+      "product_id": "prd_cell_prismatic",
+      "level1": "电芯及电池系统",
+      "level2": "方形电池",
+      "canonical_name": "方形电池",
+      "english_name": "Prismatic cell",
+      "description": "动力电池常见结构形态。",
+      "scope": "lithium_core",
+      "status": "canonical"
+    },
+    {
+      "product_id": "prd_cell_cylindrical",
+      "level1": "电芯及电池系统",
+      "level2": "圆柱电池",
+      "canonical_name": "圆柱电池",
+      "english_name": "Cylindrical cell",
+      "description": "圆柱结构电芯，包含 4680 等表述。",
+      "scope": "lithium_core",
+      "status": "canonical"
+    },
+    {
+      "product_id": "prd_cell_pouch",
+      "level1": "电芯及电池系统",
+      "level2": "软包电池",
+      "canonical_name": "软包电池",
+      "english_name": "Pouch cell",
+      "description": "软包结构电芯。",
+      "scope": "lithium_core",
+      "status": "canonical"
+    },
+    {
+      "product_id": "prd_module",
+      "level1": "电芯及电池系统",
+      "level2": "电池模组",
+      "canonical_name": "电池模组",
+      "english_name": "Battery module",
+      "description": "多个电芯组成的模块。",
+      "scope": "lithium_core",
+      "status": "canonical"
+    },
+    {
+      "product_id": "prd_pack",
+      "level1": "电芯及电池系统",
+      "level2": "电池包/PACK",
+      "canonical_name": "电池包/PACK",
+      "english_name": "Battery pack",
+      "description": "电池系统级别的封装形态，通常包含 BMS 等部件。",
+      "scope": "lithium_core",
+      "status": "canonical"
+    },
+    {
+      "product_id": "prd_bms",
+      "level1": "电芯及电池系统",
+      "level2": "BMS电池管理系统",
+      "canonical_name": "BMS电池管理系统",
+      "english_name": "BMS",
+      "description": "电池电压、温度监控和均衡管理系统。",
+      "scope": "lithium_core",
+      "status": "canonical"
+    },
+    {
+      "product_id": "prd_cell_generic",
+      "level1": "电芯及电池系统",
+      "level2": "电芯",
+      "canonical_name": "电芯",
+      "english_name": "Battery cell",
+      "description": "未明确具体形态的通用电芯表述。",
+      "scope": "lithium_core",
+      "status": "canonical"
+    },
+    {
+      "product_id": "prd_battery_system",
+      "level1": "电芯及电池系统",
+      "level2": "动力电池系统",
+      "canonical_name": "动力电池系统",
+      "english_name": "Battery system",
+      "description": "未明确到模组或PACK的动力电池系统级表述。",
+      "scope": "lithium_core",
+      "status": "canonical"
+    },
+    {
+      "product_id": "prd_separator_base_film",
+      "level1": "隔膜",
+      "level2": "隔膜基膜/原膜",
+      "canonical_name": "隔膜基膜/原膜",
+      "english_name": "Separator base film",
+      "description": "用于后续涂覆的隔膜基膜或原膜。",
+      "scope": "lithium_core",
+      "status": "canonical"
+    },
+    {
+      "product_id": "prd_cobalt_tetroxide",
+      "level1": "正极上游/前驱体",
+      "level2": "四氧化三钴",
+      "canonical_name": "四氧化三钴",
+      "english_name": "Cobalt tetroxide",
+      "description": "钴系正极上游材料，常见于三元和钴系正极前驱体语境。",
+      "scope": "lithium_core",
+      "status": "canonical"
+    },
+    {
+      "product_id": "prd_nickel_sulfate",
+      "level1": "正极上游/前驱体",
+      "level2": "硫酸镍",
+      "canonical_name": "硫酸镍",
+      "english_name": "Nickel sulfate",
+      "description": "三元前驱体和正极上游常见镍盐。",
+      "scope": "lithium_core",
+      "status": "canonical"
+    },
+    {
+      "product_id": "prd_cobalt_sulfate",
+      "level1": "正极上游/前驱体",
+      "level2": "硫酸钴",
+      "canonical_name": "硫酸钴",
+      "english_name": "Cobalt sulfate",
+      "description": "三元前驱体和正极上游常见钴盐。",
+      "scope": "lithium_core",
+      "status": "canonical"
+    },
+    {
+      "product_id": "prd_cobalt_hydroxide",
+      "level1": "正极上游/前驱体",
+      "level2": "氢氧化钴",
+      "canonical_name": "氢氧化钴",
+      "english_name": "Cobalt hydroxide",
+      "description": "钴系前驱体及正极上游中间品。",
+      "scope": "lithium_core",
+      "status": "canonical"
+    },
+    {
+      "product_id": "prd_precursor_ncm_carbonate",
+      "level1": "正极上游/前驱体",
+      "level2": "三元前驱体（镍钴锰碳酸盐）",
+      "canonical_name": "三元前驱体（镍钴锰碳酸盐）",
+      "english_name": "NCM carbonate precursor",
+      "description": "三元正极前驱体的碳酸盐体系表述，常见于部分工艺路线。",
+      "scope": "lithium_core",
+      "status": "canonical"
+    },
+    {
+      "product_id": "prd_precursor_ferrous_oxalate",
+      "level1": "正极上游/前驱体",
+      "level2": "草酸亚铁",
+      "canonical_name": "草酸亚铁",
+      "english_name": "Ferrous oxalate",
+      "description": "LFP 路线常见铁源/前驱体中间品。",
+      "scope": "lithium_core",
+      "status": "canonical"
+    },
+    {
+      "product_id": "prd_precursor_mnfephosphate",
+      "level1": "正极上游/前驱体",
+      "level2": "磷酸锰铁前驱体",
+      "canonical_name": "磷酸锰铁前驱体",
+      "english_name": "LMFP precursor",
+      "description": "LMFP 路线相关前驱体，覆盖磷酸锰铁锂上游表述。",
+      "scope": "lithium_core",
+      "status": "canonical"
+    },
+    {
+      "product_id": "prd_nickel_hydroxide",
+      "level1": "正极上游/前驱体",
+      "level2": "氢氧化镍",
+      "canonical_name": "氢氧化镍",
+      "english_name": "Nickel hydroxide",
+      "description": "三元正极上游常见镍系中间品。",
+      "scope": "lithium_core",
+      "status": "canonical"
+    },
+    {
+      "product_id": "prd_manganese_sulfate",
+      "level1": "正极上游/前驱体",
+      "level2": "硫酸锰",
+      "canonical_name": "硫酸锰",
+      "english_name": "Manganese sulfate",
+      "description": "三元前驱体和锰系正极上游常见锰盐。",
+      "scope": "lithium_core",
+      "status": "canonical"
+    },
+    {
+      "product_id": "prd_electrolyte_litfsi",
+      "level1": "电解液体系",
+      "level2": "双三氟甲基磺酰亚胺锂",
+      "canonical_name": "双三氟甲基磺酰亚胺锂",
+      "english_name": "LiTFSI",
+      "description": "高性能电解质盐和固态/高电压体系常见候选。",
+      "scope": "lithium_core",
+      "status": "canonical"
+    },
+    {
+      "product_id": "prd_electrolyte_libob",
+      "level1": "电解液体系",
+      "level2": "双草酸硼酸锂",
+      "canonical_name": "双草酸硼酸锂",
+      "english_name": "LiBOB",
+      "description": "电解液添加盐和成膜体系常见材料。",
+      "scope": "lithium_core",
+      "status": "canonical"
+    },
+    {
+      "product_id": "prd_electrolyte_lidfob",
+      "level1": "电解液体系",
+      "level2": "二氟草酸硼酸锂",
+      "canonical_name": "二氟草酸硼酸锂",
+      "english_name": "LiDFOB",
+      "description": "常见功能性电解质盐/添加盐。",
+      "scope": "lithium_core",
+      "status": "canonical"
+    },
+    {
+      "product_id": "prd_electrolyte_emc",
+      "level1": "电解液体系",
+      "level2": "碳酸甲乙酯",
+      "canonical_name": "碳酸甲乙酯",
+      "english_name": "EMC",
+      "description": "电解液中的常见碳酸酯溶剂。",
+      "scope": "lithium_core",
+      "status": "canonical"
+    },
+    {
+      "product_id": "prd_electrolyte_dec",
+      "level1": "电解液体系",
+      "level2": "碳酸二乙酯",
+      "canonical_name": "碳酸二乙酯",
+      "english_name": "DEC",
+      "description": "电解液中的常见碳酸酯溶剂。",
+      "scope": "lithium_core",
+      "status": "canonical"
+    },
+    {
+      "product_id": "prd_electrolyte_pc",
+      "level1": "电解液体系",
+      "level2": "碳酸丙烯酯",
+      "canonical_name": "碳酸丙烯酯",
+      "english_name": "PC",
+      "description": "电解液中的环状碳酸酯溶剂。",
+      "scope": "lithium_core",
+      "status": "canonical"
+    },
+    {
+      "product_id": "prd_electrolyte_vc",
+      "level1": "电解液体系",
+      "level2": "碳酸亚乙烯酯",
+      "canonical_name": "碳酸亚乙烯酯",
+      "english_name": "VC",
+      "description": "典型成膜添加剂，常见于高倍率和快充体系。",
+      "scope": "lithium_core",
+      "status": "canonical"
+    },
+    {
+      "product_id": "prd_electrolyte_fec",
+      "level1": "电解液体系",
+      "level2": "氟代碳酸乙烯酯",
+      "canonical_name": "氟代碳酸乙烯酯",
+      "english_name": "FEC",
+      "description": "典型成膜添加剂，常见于硅基负极和高倍率体系。",
+      "scope": "lithium_core",
+      "status": "canonical"
+    },
+    {
+      "product_id": "prd_aux_conductive_carbon_black",
+      "level1": "负极辅材/关键辅材",
+      "level2": "炭黑导电剂",
+      "canonical_name": "炭黑导电剂",
+      "english_name": "Carbon black conductive agent",
+      "description": "电极浆料常见导电材料，覆盖 Super P、乙炔黑等表述。",
+      "scope": "lithium_core",
+      "status": "canonical"
+    },
+    {
+      "product_id": "prd_aux_conductive_cnt",
+      "level1": "负极辅材/关键辅材",
+      "level2": "碳纳米管",
+      "canonical_name": "碳纳米管",
+      "english_name": "CNT",
+      "description": "高倍率和高能量密度电极常见导电材料。",
+      "scope": "lithium_core",
+      "status": "canonical"
+    },
+    {
+      "product_id": "prd_aux_binder_pvdf",
+      "level1": "负极辅材/关键辅材",
+      "level2": "PVDF粘结剂",
+      "canonical_name": "PVDF粘结剂",
+      "english_name": "PVDF binder",
+      "description": "正极浆料常见粘结剂，也常作为高分子粘结材料被单独提及。",
+      "scope": "lithium_core",
+      "status": "canonical"
+    },
+    {
+      "product_id": "prd_aux_binder_sbr_cmc",
+      "level1": "负极辅材/关键辅材",
+      "level2": "SBR/CMC粘结剂",
+      "canonical_name": "SBR/CMC粘结剂",
+      "english_name": "SBR / CMC binder",
+      "description": "负极水系浆料常见粘结体系。",
+      "scope": "lithium_core",
+      "status": "canonical"
+    },
+    {
+      "product_id": "prd_aux_nmp",
+      "level1": "负极辅材/关键辅材",
+      "level2": "NMP溶剂",
+      "canonical_name": "NMP溶剂",
+      "english_name": "N-methyl-2-pyrrolidone",
+      "description": "正极浆料和粘结体系常见工艺溶剂。",
+      "scope": "lithium_core",
+      "status": "canonical"
+    },
+    {
+      "product_id": "prd_recycling_waste_battery",
+      "level1": "回收/再生材料",
+      "level2": "废旧电池",
+      "canonical_name": "废旧电池",
+      "english_name": "Waste batteries",
+      "description": "退役动力电池、消费电池等回收利用输入物。",
+      "scope": "lithium_core",
+      "status": "canonical"
+    },
+    {
+      "product_id": "prd_recycling_black_mass",
+      "level1": "回收/再生材料",
+      "level2": "电池黑粉",
+      "canonical_name": "电池黑粉",
+      "english_name": "Black mass",
+      "description": "废旧电池破碎分选后形成的含镍钴锂等金属的粉料。",
+      "scope": "lithium_core",
+      "status": "canonical"
+    },
+    {
+      "product_id": "prd_recycling_scrap_material",
+      "level1": "回收/再生材料",
+      "level2": "废旧料/再生料",
+      "canonical_name": "废旧料/再生料",
+      "english_name": "Scrap and recycled materials",
+      "description": "电池材料生产和回收环节中的废旧料、边角料、再生材料等泛称。",
+      "scope": "lithium_core",
+      "status": "canonical"
+    },
+    {
+      "product_id": "prd_metal_nickel",
+      "level1": "镍钴锰原料",
+      "level2": "金属镍",
+      "canonical_name": "金属镍",
+      "english_name": "Nickel metal",
+      "description": "正极材料和前驱体上游的镍金属原料。",
+      "scope": "lithium_core",
+      "status": "canonical"
+    },
+    {
+      "product_id": "prd_metal_cobalt",
+      "level1": "镍钴锰原料",
+      "level2": "金属钴",
+      "canonical_name": "金属钴",
+      "english_name": "Cobalt metal",
+      "description": "正极材料和前驱体上游的钴金属原料。",
+      "scope": "lithium_core",
+      "status": "canonical"
+    },
+    {
+      "product_id": "prd_metal_nickel_powder",
+      "level1": "镍钴锰原料",
+      "level2": "镍粉",
+      "canonical_name": "镍粉",
+      "english_name": "Nickel powder",
+      "description": "含镍粉体原料，常见于镍钴锰前驱体或相关金属材料供应链。",
+      "scope": "lithium_core",
+      "status": "canonical"
+    },
+    {
+      "product_id": "prd_metal_cobalt_powder",
+      "level1": "镍钴锰原料",
+      "level2": "钴粉",
+      "canonical_name": "钴粉",
+      "english_name": "Cobalt powder",
+      "description": "含钴粉体原料，常见于钴材料和正极前驱体供应链。",
+      "scope": "lithium_core",
+      "status": "canonical"
+    },
+    {
+      "product_id": "prd_metal_cobalt_concentrate",
+      "level1": "镍钴锰原料",
+      "level2": "钴精矿",
+      "canonical_name": "钴精矿",
+      "english_name": "Cobalt concentrate",
+      "description": "钴资源和冶炼上游原料。",
+      "scope": "lithium_core",
+      "status": "canonical"
+    },
+    {
+      "product_id": "prd_metal_mhp",
+      "level1": "镍钴锰原料",
+      "level2": "镍钴混合氢氧化物",
+      "canonical_name": "镍钴混合氢氧化物",
+      "english_name": "Mixed hydroxide precipitate",
+      "description": "MHP，湿法冶炼中间品，常用于制备硫酸镍、硫酸钴或前驱体。",
+      "scope": "lithium_core",
+      "status": "canonical"
+    },
+    {
+      "product_id": "prd_metal_msp",
+      "level1": "镍钴锰原料",
+      "level2": "镍钴混合硫化物",
+      "canonical_name": "镍钴混合硫化物",
+      "english_name": "Mixed sulfide precipitate",
+      "description": "MSP，含镍钴湿法冶炼中间品。",
+      "scope": "lithium_core",
+      "status": "canonical"
+    },
+    {
+      "product_id": "prd_phosphorus_phosphoric_acid",
+      "level1": "磷源/铁源材料",
+      "level2": "磷酸",
+      "canonical_name": "磷酸",
+      "english_name": "Phosphoric acid",
+      "description": "磷酸铁、磷酸铁锂等磷系材料的重要磷源。",
+      "scope": "lithium_core",
+      "status": "canonical"
+    },
+    {
+      "product_id": "prd_phosphorus_map",
+      "level1": "磷源/铁源材料",
+      "level2": "磷酸二氢铵",
+      "canonical_name": "磷酸二氢铵",
+      "english_name": "Monoammonium phosphate",
+      "description": "磷系正极材料上游常见磷源。",
+      "scope": "lithium_core",
+      "status": "canonical"
+    },
+    {
+      "product_id": "prd_phosphorus_dap",
+      "level1": "磷源/铁源材料",
+      "level2": "磷酸氢二铵",
+      "canonical_name": "磷酸氢二铵",
+      "english_name": "Diammonium phosphate",
+      "description": "磷系正极材料上游可见磷源。",
+      "scope": "lithium_core",
+      "status": "canonical"
+    },
+    {
+      "product_id": "prd_electrolyte_additives_other",
+      "level1": "电解液体系",
+      "level2": "电解液添加剂（其他）",
+      "canonical_name": "电解液添加剂（其他）",
+      "english_name": "Other electrolyte additives",
+      "description": "锂电电解液相关添加剂的兜底二级类，仅在上下文明确为电解液体系时使用。",
+      "scope": "lithium_core",
+      "status": "canonical"
+    },
+    {
+      "product_id": "prd_other",
+      "level1": "其他",
+      "level2": "其他",
+      "canonical_name": "其他",
+      "english_name": "Other / out of scope",
+      "description": "无法稳定归入锂电 taxonomy 的产品、服务、设备或泛称。",
+      "scope": "other",
+      "status": "synthetic"
+    }
+  ]
+}

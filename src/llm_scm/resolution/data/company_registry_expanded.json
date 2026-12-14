@@ -1,0 +1,2272 @@
+{
+  "companies": [
+    {
+      "company_id": "cmp_001",
+      "canonical_name": "天齐锂业股份有限公司",
+      "canonical_name_norm": "天齐锂业",
+      "full_name": "天齐锂业股份有限公司",
+      "entity_type": "seed_company",
+      "group_id": "cmp_001",
+      "analysis_node_id": "cmp_001",
+      "listed_company_id": "cmp_001",
+      "parent_company_id": null,
+      "is_seed": true,
+      "status": "canonical",
+      "industry_scope": "lithium_core",
+      "observed_mentions": [
+        {
+          "mention": "四川天齐锂业股份有限公司"
+        }
+      ]
+    },
+    {
+      "company_id": "cmp_002",
+      "canonical_name": "江西赣锋锂业集团股份有限公司",
+      "canonical_name_norm": "江西赣锋锂业",
+      "full_name": "江西赣锋锂业集团股份有限公司",
+      "entity_type": "seed_company",
+      "group_id": "cmp_002",
+      "analysis_node_id": "cmp_002",
+      "listed_company_id": "cmp_002",
+      "parent_company_id": null,
+      "is_seed": true,
+      "status": "canonical",
+      "industry_scope": "lithium_core",
+      "observed_mentions": [
+        {
+          "mention": "赣锋锂业"
+        }
+      ]
+    },
+    {
+      "company_id": "cmp_003",
+      "canonical_name": "融捷股份有限公司",
+      "canonical_name_norm": "融捷",
+      "full_name": "融捷股份有限公司",
+      "entity_type": "seed_company",
+      "group_id": "cmp_003",
+      "analysis_node_id": "cmp_003",
+      "listed_company_id": "cmp_003",
+      "parent_company_id": null,
+      "is_seed": true,
+      "status": "canonical",
+      "industry_scope": "lithium_core",
+      "observed_mentions": [
+        {
+          "mention": "广州路翔股份有限公司"
+        }
+      ]
+    },
+    {
+      "company_id": "cmp_004",
+      "canonical_name": "青海盐湖工业股份有限公司",
+      "canonical_name_norm": "青海盐湖工业",
+      "full_name": "青海盐湖工业股份有限公司",
+      "entity_type": "seed_company",
+      "group_id": "cmp_004",
+      "analysis_node_id": "cmp_004",
+      "listed_company_id": "cmp_004",
+      "parent_company_id": null,
+      "is_seed": true,
+      "status": "canonical",
+      "industry_scope": "lithium_core",
+      "observed_mentions": [
+        {
+          "mention": "青海盐湖工业股份有限公司"
+        },
+        {
+          "mention": "青海盐湖工业股份有限公司"
+        }
+      ]
+    },
+    {
+      "company_id": "cmp_005",
+      "canonical_name": "藏格矿业股份有限公司",
+      "canonical_name_norm": "藏格矿业",
+      "full_name": "藏格矿业股份有限公司",
+      "entity_type": "seed_company",
+      "group_id": "cmp_005",
+      "analysis_node_id": "cmp_005",
+      "listed_company_id": "cmp_005",
+      "parent_company_id": null,
+      "is_seed": true,
+      "status": "canonical",
+      "industry_scope": "lithium_core",
+      "observed_mentions": [
+        {
+          "mention": "金谷源控股股份有限公司"
+        }
+      ]
+    },
+    {
+      "company_id": "cmp_006",
+      "canonical_name": "四川雅化实业集团股份有限公司",
+      "canonical_name_norm": "四川雅化实业",
+      "full_name": "四川雅化实业集团股份有限公司",
+      "entity_type": "seed_company",
+      "group_id": "cmp_006",
+      "analysis_node_id": "cmp_006",
+      "listed_company_id": "cmp_006",
+      "parent_company_id": null,
+      "is_seed": true,
+      "status": "canonical",
+      "industry_scope": "lithium_core",
+      "observed_mentions": [
+        {
+          "mention": "四川雅化实业集团股份有限公司"
+        },
+        {
+          "mention": "四川雅化实业集团股份有限公司"
+        }
+      ]
+    },
+    {
+      "company_id": "cmp_007",
+      "canonical_name": "盛新锂能集团股份有限公司",
+      "canonical_name_norm": "盛新锂能",
+      "full_name": "盛新锂能集团股份有限公司",
+      "entity_type": "seed_company",
+      "group_id": "cmp_007",
+      "analysis_node_id": "cmp_007",
+      "listed_company_id": "cmp_007",
+      "parent_company_id": null,
+      "is_seed": true,
+      "status": "canonical",
+      "industry_scope": "lithium_core",
+      "observed_mentions": [
+        {
+          "mention": "广东威华股份有限公司"
+        }
+      ]
+    },
+    {
+      "company_id": "cmp_008",
+      "canonical_name": "格林美股份有限公司",
+      "canonical_name_norm": "格林美",
+      "full_name": "格林美股份有限公司",
+      "entity_type": "seed_company",
+      "group_id": "cmp_008",
+      "analysis_node_id": "cmp_008",
+      "listed_company_id": "cmp_008",
+      "parent_company_id": null,
+      "is_seed": true,
+      "status": "canonical",
+      "industry_scope": "lithium_core",
+      "observed_mentions": [
+        {
+          "mention": "深圳市格林美高新技术股份有限公司"
+        },
+        {
+          "mention": "格林美股份有限公司"
+        },
+        {
+          "mention": "格林美股份有限公司"
+        }
+      ]
+    },
+    {
+      "company_id": "cmp_009",
+      "canonical_name": "中伟新材料股份有限公司",
+      "canonical_name_norm": "中伟新材料",
+      "full_name": "中伟新材料股份有限公司",
+      "entity_type": "seed_company",
+      "group_id": "cmp_009",
+      "analysis_node_id": "cmp_009",
+      "listed_company_id": "cmp_009",
+      "parent_company_id": null,
+      "is_seed": true,
+      "status": "canonical",
+      "industry_scope": "lithium_core",
+      "observed_mentions": [
+        {
+          "mention": "中伟新材料股份有限公司"
+        },
+        {
+          "mention": "中伟新材料股份有限公司"
+        },
+        {
+          "mention": "中伟新材"
+        }
+      ]
+    },
+    {
+      "company_id": "cmp_010",
+      "canonical_name": "浙江华友钴业股份有限公司",
+      "canonical_name_norm": "浙江华友钴业",
+      "full_name": "浙江华友钴业股份有限公司",
+      "entity_type": "seed_company",
+      "group_id": "cmp_010",
+      "analysis_node_id": "cmp_010",
+      "listed_company_id": "cmp_010",
+      "parent_company_id": null,
+      "is_seed": true,
+      "status": "canonical",
+      "industry_scope": "lithium_core",
+      "observed_mentions": [
+        {
+          "mention": "浙江华友钴业股份有限公司"
+        },
+        {
+          "mention": "浙江华友钴业股份有限公司"
+        },
+        {
+          "mention": "华友钴业"
+        }
+      ]
+    },
+    {
+      "company_id": "cmp_011",
+      "canonical_name": "宁波容百新能源科技股份有限公司",
+      "canonical_name_norm": "宁波容百新能源科技",
+      "full_name": "宁波容百新能源科技股份有限公司",
+      "entity_type": "seed_company",
+      "group_id": "cmp_011",
+      "analysis_node_id": "cmp_011",
+      "listed_company_id": "cmp_011",
+      "parent_company_id": null,
+      "is_seed": true,
+      "status": "canonical",
+      "industry_scope": "lithium_core",
+      "observed_mentions": [
+        {
+          "mention": "宁波容百新能源科技股份有限公司"
+        },
+        {
+          "mention": "宁波容百新能源科技股份有限公司"
+        }
+      ]
+    },
+    {
+      "company_id": "cmp_012",
+      "canonical_name": "北京当升材料科技股份有限公司",
+      "canonical_name_norm": "北京当升材料科技",
+      "full_name": "北京当升材料科技股份有限公司",
+      "entity_type": "seed_company",
+      "group_id": "cmp_012",
+      "analysis_node_id": "cmp_012",
+      "listed_company_id": "cmp_012",
+      "parent_company_id": null,
+      "is_seed": true,
+      "status": "canonical",
+      "industry_scope": "lithium_core",
+      "observed_mentions": [
+        {
+          "mention": "北京当升材料科技股份有限公司"
+        },
+        {
+          "mention": "北京当升材料科技股份有限公司"
+        },
+        {
+          "mention": "当升科技"
+        }
+      ]
+    },
+    {
+      "company_id": "cmp_013",
+      "canonical_name": "五矿新能源材料（湖南）股份有限公司",
+      "canonical_name_norm": "五矿新能源材料",
+      "full_name": "五矿新能源材料（湖南）股份有限公司",
+      "entity_type": "seed_company",
+      "group_id": "cmp_013",
+      "analysis_node_id": "cmp_013",
+      "listed_company_id": "cmp_013",
+      "parent_company_id": null,
+      "is_seed": true,
+      "status": "canonical",
+      "industry_scope": "lithium_core",
+      "observed_mentions": [
+        {
+          "mention": "湖南长远锂科股份有限公司"
+        }
+      ]
+    },
+    {
+      "company_id": "cmp_014",
+      "canonical_name": "湖南裕能新能源电池材料股份有限公司",
+      "canonical_name_norm": "湖南裕能新能源电池材料",
+      "full_name": "湖南裕能新能源电池材料股份有限公司",
+      "entity_type": "seed_company",
+      "group_id": "cmp_014",
+      "analysis_node_id": "cmp_014",
+      "listed_company_id": "cmp_014",
+      "parent_company_id": null,
+      "is_seed": true,
+      "status": "canonical",
+      "industry_scope": "lithium_core",
+      "observed_mentions": [
+        {
+          "mention": "湖南裕能新能源电池材料股份有限公司"
+        },
+        {
+          "mention": "湖南裕能新能源电池材料股份有限公司"
+        },
+        {
+          "mention": "湖南裕能"
+        }
+      ]
+    },
+    {
+      "company_id": "cmp_015",
+      "canonical_name": "深圳市德方纳米科技股份有限公司",
+      "canonical_name_norm": "深圳市德方纳米科技",
+      "full_name": "深圳市德方纳米科技股份有限公司",
+      "entity_type": "seed_company",
+      "group_id": "cmp_015",
+      "analysis_node_id": "cmp_015",
+      "listed_company_id": "cmp_015",
+      "parent_company_id": null,
+      "is_seed": true,
+      "status": "canonical",
+      "industry_scope": "lithium_core",
+      "observed_mentions": [
+        {
+          "mention": "深圳市德方纳米科技股份有限公司"
+        },
+        {
+          "mention": "深圳市德方纳米科技股份有限公司"
+        },
+        {
+          "mention": "德方纳米"
+        }
+      ]
+    },
+    {
+      "company_id": "cmp_016",
+      "canonical_name": "湖北万润新能源科技股份有限公司",
+      "canonical_name_norm": "湖北万润新能源科技",
+      "full_name": "湖北万润新能源科技股份有限公司",
+      "entity_type": "seed_company",
+      "group_id": "cmp_016",
+      "analysis_node_id": "cmp_016",
+      "listed_company_id": "cmp_016",
+      "parent_company_id": null,
+      "is_seed": true,
+      "status": "canonical",
+      "industry_scope": "lithium_core",
+      "observed_mentions": [
+        {
+          "mention": "湖北万润新能源科技股份有限公司"
+        },
+        {
+          "mention": "湖北万润新能源科技股份有限公司"
+        }
+      ]
+    },
+    {
+      "company_id": "cmp_017",
+      "canonical_name": "贝特瑞新材料集团股份有限公司",
+      "canonical_name_norm": "贝特瑞新材料",
+      "full_name": "贝特瑞新材料集团股份有限公司",
+      "entity_type": "seed_company",
+      "group_id": "cmp_017",
+      "analysis_node_id": "cmp_017",
+      "listed_company_id": "cmp_017",
+      "parent_company_id": null,
+      "is_seed": true,
+      "status": "canonical",
+      "industry_scope": "lithium_core",
+      "observed_mentions": [
+        {
+          "mention": "贝特瑞新材料集团股份有限公司"
+        },
+        {
+          "mention": "贝特瑞新材料集团股份有限公司"
+        },
+        {
+          "mention": "贝特瑞"
+        }
+      ]
+    },
+    {
+      "company_id": "cmp_018",
+      "canonical_name": "上海璞泰来新能源科技股份有限公司",
+      "canonical_name_norm": "上海璞泰来新能源科技",
+      "full_name": "上海璞泰来新能源科技股份有限公司",
+      "entity_type": "seed_company",
+      "group_id": "cmp_018",
+      "analysis_node_id": "cmp_018",
+      "listed_company_id": "cmp_018",
+      "parent_company_id": null,
+      "is_seed": true,
+      "status": "canonical",
+      "industry_scope": "lithium_core",
+      "observed_mentions": [
+        {
+          "mention": "上海璞泰来新能源科技股份有限公司"
+        },
+        {
+          "mention": "上海璞泰来新能源科技股份有限公司"
+        }
+      ]
+    },
+    {
+      "company_id": "cmp_019",
+      "canonical_name": "杉杉股份有限公司",
+      "canonical_name_norm": "杉杉",
+      "full_name": "杉杉股份有限公司",
+      "entity_type": "seed_company",
+      "group_id": "cmp_019",
+      "analysis_node_id": "cmp_019",
+      "listed_company_id": "cmp_019",
+      "parent_company_id": null,
+      "is_seed": true,
+      "status": "canonical",
+      "industry_scope": "lithium_core",
+      "observed_mentions": [
+        {
+          "mention": "宁波杉杉股份有限公司"
+        }
+      ]
+    },
+    {
+      "company_id": "cmp_020",
+      "canonical_name": "云南恩捷新材料股份有限公司",
+      "canonical_name_norm": "云南恩捷新材料",
+      "full_name": "云南恩捷新材料股份有限公司",
+      "entity_type": "seed_company",
+      "group_id": "cmp_020",
+      "analysis_node_id": "cmp_020",
+      "listed_company_id": "cmp_020",
+      "parent_company_id": null,
+      "is_seed": true,
+      "status": "canonical",
+      "industry_scope": "lithium_core",
+      "observed_mentions": [
+        {
+          "mention": "云南创新新材料股份有限公司"
+        }
+      ]
+    },
+    {
+      "company_id": "cmp_021",
+      "canonical_name": "深圳市星源材质科技股份有限公司",
+      "canonical_name_norm": "深圳市星源材质科技",
+      "full_name": "深圳市星源材质科技股份有限公司",
+      "entity_type": "seed_company",
+      "group_id": "cmp_021",
+      "analysis_node_id": "cmp_021",
+      "listed_company_id": "cmp_021",
+      "parent_company_id": null,
+      "is_seed": true,
+      "status": "canonical",
+      "industry_scope": "lithium_core",
+      "observed_mentions": [
+        {
+          "mention": "深圳市星源材质科技股份有限公司"
+        },
+        {
+          "mention": "深圳市星源材质科技股份有限公司"
+        }
+      ]
+    },
+    {
+      "company_id": "cmp_022",
+      "canonical_name": "广州天赐高新材料股份有限公司",
+      "canonical_name_norm": "广州天赐高新材料",
+      "full_name": "广州天赐高新材料股份有限公司",
+      "entity_type": "seed_company",
+      "group_id": "cmp_022",
+      "analysis_node_id": "cmp_022",
+      "listed_company_id": "cmp_022",
+      "parent_company_id": null,
+      "is_seed": true,
+      "status": "canonical",
+      "industry_scope": "lithium_core",
+      "observed_mentions": [
+        {
+          "mention": "广州天赐高新材料股份有限公司"
+        },
+        {
+          "mention": "广州天赐高新材料股份有限公司"
+        },
+        {
+          "mention": "天赐材料"
+        }
+      ]
+    },
+    {
+      "company_id": "cmp_023",
+      "canonical_name": "深圳新宙邦科技股份有限公司",
+      "canonical_name_norm": "深圳新宙邦科技",
+      "full_name": "深圳新宙邦科技股份有限公司",
+      "entity_type": "seed_company",
+      "group_id": "cmp_023",
+      "analysis_node_id": "cmp_023",
+      "listed_company_id": "cmp_023",
+      "parent_company_id": null,
+      "is_seed": true,
+      "status": "canonical",
+      "industry_scope": "lithium_core",
+      "observed_mentions": [
+        {
+          "mention": "深圳新宙邦科技股份有限公司"
+        },
+        {
+          "mention": "深圳新宙邦科技股份有限公司"
+        }
+      ]
+    },
+    {
+      "company_id": "cmp_024",
+      "canonical_name": "多氟多新材料股份有限公司",
+      "canonical_name_norm": "多氟多新材料",
+      "full_name": "多氟多新材料股份有限公司",
+      "entity_type": "seed_company",
+      "group_id": "cmp_024",
+      "analysis_node_id": "cmp_024",
+      "listed_company_id": "cmp_024",
+      "parent_company_id": null,
+      "is_seed": true,
+      "status": "canonical",
+      "industry_scope": "lithium_core",
+      "observed_mentions": [
+        {
+          "mention": "多氟多化工股份有限公司"
+        },
+        {
+          "mention": "多氟多"
+        }
+      ]
+    },
+    {
+      "company_id": "cmp_025",
+      "canonical_name": "宁德时代新能源科技股份有限公司",
+      "canonical_name_norm": "宁德时代新能源科技",
+      "full_name": "宁德时代新能源科技股份有限公司",
+      "entity_type": "seed_company",
+      "group_id": "cmp_025",
+      "analysis_node_id": "cmp_025",
+      "listed_company_id": "cmp_025",
+      "parent_company_id": null,
+      "is_seed": true,
+      "status": "canonical",
+      "industry_scope": "downstream",
+      "observed_mentions": [
+        {
+          "mention": "宁德时代新能源科技股份有限公司"
+        },
+        {
+          "mention": "宁德时代新能源科技股份有限公司"
+        },
+        {
+          "mention": "宁德时代"
+        },
+        {
+          "mention": "CATL"
+        }
+      ]
+    },
+    {
+      "company_id": "cmp_026",
+      "canonical_name": "比亚迪股份有限公司",
+      "canonical_name_norm": "比亚迪",
+      "full_name": "比亚迪股份有限公司",
+      "entity_type": "seed_company",
+      "group_id": "cmp_026",
+      "analysis_node_id": "cmp_026",
+      "listed_company_id": "cmp_026",
+      "parent_company_id": null,
+      "is_seed": true,
+      "status": "canonical",
+      "industry_scope": "downstream",
+      "observed_mentions": [
+        {
+          "mention": "比亚迪股份有限公司"
+        },
+        {
+          "mention": "比亚迪股份有限公司"
+        },
+        {
+          "mention": "深圳比亚迪"
+        }
+      ]
+    },
+    {
+      "company_id": "cmp_027",
+      "canonical_name": "惠州亿纬锂能股份有限公司",
+      "canonical_name_norm": "惠州亿纬锂能",
+      "full_name": "惠州亿纬锂能股份有限公司",
+      "entity_type": "seed_company",
+      "group_id": "cmp_027",
+      "analysis_node_id": "cmp_027",
+      "listed_company_id": "cmp_027",
+      "parent_company_id": null,
+      "is_seed": true,
+      "status": "canonical",
+      "industry_scope": "downstream",
+      "observed_mentions": [
+        {
+          "mention": "惠州亿纬锂能股份有限公司"
+        },
+        {
+          "mention": "惠州亿纬锂能股份有限公司"
+        },
+        {
+          "mention": "亿纬锂能"
+        }
+      ]
+    },
+    {
+      "company_id": "cmp_028",
+      "canonical_name": "国轩高科股份有限公司",
+      "canonical_name_norm": "国轩高科",
+      "full_name": "国轩高科股份有限公司",
+      "entity_type": "seed_company",
+      "group_id": "cmp_028",
+      "analysis_node_id": "cmp_028",
+      "listed_company_id": "cmp_028",
+      "parent_company_id": null,
+      "is_seed": true,
+      "status": "canonical",
+      "industry_scope": "downstream",
+      "observed_mentions": [
+        {
+          "mention": "江苏东源电器集团股份有限公司"
+        }
+      ]
+    },
+    {
+      "company_id": "cmp_029",
+      "canonical_name": "中创新航科技集团股份有限公司",
+      "canonical_name_norm": "中创新航科技",
+      "full_name": "中创新航科技集团股份有限公司",
+      "entity_type": "seed_company",
+      "group_id": "cmp_029",
+      "analysis_node_id": "cmp_029",
+      "listed_company_id": "cmp_029",
+      "parent_company_id": null,
+      "is_seed": true,
+      "status": "canonical",
+      "industry_scope": "downstream",
+      "observed_mentions": [
+        {
+          "mention": "中創新航科技股份有限公司"
+        },
+        {
+          "mention": "中航锂电"
+        },
+        {
+          "mention": "中创新航"
+        }
+      ]
+    },
+    {
+      "company_id": "cmp_030",
+      "canonical_name": "NIO Inc.",
+      "canonical_name_norm": "nioinc",
+      "full_name": "NIO Inc.",
+      "entity_type": "seed_company",
+      "group_id": "cmp_030",
+      "analysis_node_id": "cmp_030",
+      "listed_company_id": "cmp_030",
+      "parent_company_id": null,
+      "is_seed": true,
+      "status": "canonical",
+      "industry_scope": "downstream"
+    },
+    {
+      "company_id": "cmp_031",
+      "canonical_name": "Li Auto Inc.",
+      "canonical_name_norm": "liautoinc",
+      "full_name": "Li Auto Inc.",
+      "entity_type": "seed_company",
+      "group_id": "cmp_031",
+      "analysis_node_id": "cmp_031",
+      "listed_company_id": "cmp_031",
+      "parent_company_id": null,
+      "is_seed": true,
+      "status": "canonical",
+      "industry_scope": "downstream",
+      "observed_mentions": [
+        {
+          "mention": "Li Auto Inc."
+        },
+        {
+          "mention": "Li Auto Inc."
+        }
+      ]
+    },
+    {
+      "company_id": "cmp_032",
+      "canonical_name": "XPeng Inc.",
+      "canonical_name_norm": "xpenginc",
+      "full_name": "XPeng Inc.",
+      "entity_type": "seed_company",
+      "group_id": "cmp_032",
+      "analysis_node_id": "cmp_032",
+      "listed_company_id": "cmp_032",
+      "parent_company_id": null,
+      "is_seed": true,
+      "status": "canonical",
+      "industry_scope": "downstream",
+      "observed_mentions": [
+        {
+          "mention": "XPeng Inc."
+        },
+        {
+          "mention": "XPeng Inc."
+        },
+        {
+          "mention": "小鵬汽車"
+        }
+      ]
+    },
+    {
+      "company_id": "cmp_033",
+      "canonical_name": "广州汽车集团股份有限公司",
+      "canonical_name_norm": "广州汽车",
+      "full_name": "广州汽车集团股份有限公司",
+      "entity_type": "seed_company",
+      "group_id": "cmp_033",
+      "analysis_node_id": "cmp_033",
+      "listed_company_id": "cmp_033",
+      "parent_company_id": null,
+      "is_seed": true,
+      "status": "canonical",
+      "industry_scope": "downstream",
+      "observed_mentions": [
+        {
+          "mention": "时代广汽"
+        }
+      ]
+    },
+    {
+      "company_id": "cmp_034",
+      "canonical_name": "吉利汽车控股有限公司",
+      "canonical_name_norm": "吉利汽车控股",
+      "full_name": "吉利汽车控股有限公司",
+      "entity_type": "seed_company",
+      "group_id": "cmp_034",
+      "analysis_node_id": "cmp_034",
+      "listed_company_id": "cmp_034",
+      "parent_company_id": null,
+      "is_seed": true,
+      "status": "canonical",
+      "industry_scope": "downstream",
+      "observed_mentions": [
+        {
+          "mention": "吉利"
+        }
+      ]
+    },
+    {
+      "company_id": "cmp_ext_001",
+      "canonical_name": "LG Chem, Ltd.",
+      "full_name": "LG Chem, Ltd.",
+      "entity_type": "external_listed_company",
+      "group_id": "cmp_ext_001",
+      "analysis_node_id": "cmp_ext_001",
+      "listed_company_id": "cmp_ext_001",
+      "parent_company_id": null,
+      "is_seed": false,
+      "status": "canonical",
+      "industry_scope": "lithium_related",
+      "canonical_name_norm": "lgchemltd",
+      "observed_mentions": [
+        {
+          "mention": "LG化学"
+        },
+        {
+          "mention": "韩国LG化学"
+        }
+      ]
+    },
+    {
+      "company_id": "cmp_ext_002",
+      "canonical_name": "Samsung SDI Co., Ltd.",
+      "full_name": "Samsung SDI Co., Ltd.",
+      "entity_type": "external_listed_company",
+      "group_id": "cmp_ext_002",
+      "analysis_node_id": "cmp_ext_002",
+      "listed_company_id": "cmp_ext_002",
+      "parent_company_id": null,
+      "is_seed": false,
+      "status": "canonical",
+      "industry_scope": "lithium_related",
+      "canonical_name_norm": "samsungsdicoltd",
+      "observed_mentions": [
+        {
+          "mention": "三星SDI"
+        },
+        {
+          "mention": "三星SDI株式会社"
+        }
+      ]
+    },
+    {
+      "company_id": "cmp_ext_003",
+      "canonical_name": "Amperex Technology Limited",
+      "full_name": "Amperex Technology Limited",
+      "entity_type": "external_group_entity",
+      "group_id": "cmp_ext_003",
+      "analysis_node_id": "cmp_ext_003",
+      "listed_company_id": null,
+      "parent_company_id": null,
+      "is_seed": false,
+      "status": "canonical",
+      "industry_scope": "lithium_related",
+      "canonical_name_norm": "amperextechnologylimited",
+      "observed_mentions": [
+        {
+          "mention": "ATL"
+        },
+        {
+          "mention": "宁德新能源"
+        }
+      ]
+    },
+    {
+      "company_id": "cmp_ext_004",
+      "canonical_name": "天津力神电池股份有限公司",
+      "full_name": "天津力神电池股份有限公司",
+      "entity_type": "external_legal_entity",
+      "group_id": "cmp_ext_004",
+      "analysis_node_id": "cmp_ext_004",
+      "listed_company_id": null,
+      "parent_company_id": null,
+      "is_seed": false,
+      "status": "canonical",
+      "industry_scope": "lithium_related",
+      "canonical_name_norm": "天津力神电池",
+      "observed_mentions": [
+        {
+          "mention": "天津力神"
+        },
+        {
+          "mention": "力神"
+        },
+        {
+          "mention": "天津力神电池股份有限公司"
+        },
+        {
+          "mention": "天津力神电池股份有限公司"
+        }
+      ]
+    },
+    {
+      "company_id": "cmp_ext_005",
+      "canonical_name": "厦门钨业股份有限公司",
+      "full_name": "厦门钨业股份有限公司",
+      "entity_type": "external_listed_company",
+      "group_id": "cmp_ext_005",
+      "analysis_node_id": "cmp_ext_005",
+      "listed_company_id": "cmp_ext_005",
+      "parent_company_id": null,
+      "is_seed": false,
+      "status": "canonical",
+      "industry_scope": "lithium_related",
+      "canonical_name_norm": "厦门钨业",
+      "observed_mentions": [
+        {
+          "mention": "厦门钨业"
+        },
+        {
+          "mention": "厦门钨业股份有限公司"
+        },
+        {
+          "mention": "厦门钨业股份有限公司"
+        }
+      ]
+    },
+    {
+      "company_id": "cmp_ext_006",
+      "canonical_name": "广东鹏辉能源科技股份有限公司",
+      "full_name": "广东鹏辉能源科技股份有限公司",
+      "entity_type": "external_listed_company",
+      "group_id": "cmp_ext_006",
+      "analysis_node_id": "cmp_ext_006",
+      "listed_company_id": "cmp_ext_006",
+      "parent_company_id": null,
+      "is_seed": false,
+      "status": "canonical",
+      "industry_scope": "lithium_related",
+      "canonical_name_norm": "广东鹏辉能源科技",
+      "observed_mentions": [
+        {
+          "mention": "鹏辉能源"
+        }
+      ]
+    },
+    {
+      "company_id": "cmp_ext_007",
+      "canonical_name": "天津捷威动力工业有限公司",
+      "full_name": "天津捷威动力工业有限公司",
+      "entity_type": "external_legal_entity",
+      "group_id": "cmp_ext_007",
+      "analysis_node_id": "cmp_ext_007",
+      "listed_company_id": null,
+      "parent_company_id": null,
+      "is_seed": false,
+      "status": "canonical",
+      "industry_scope": "lithium_related",
+      "canonical_name_norm": "天津捷威动力工业",
+      "observed_mentions": [
+        {
+          "mention": "捷威动力"
+        }
+      ]
+    },
+    {
+      "company_id": "cmp_ext_008",
+      "canonical_name": "深圳市比克电池有限公司",
+      "full_name": "深圳市比克电池有限公司",
+      "entity_type": "external_legal_entity",
+      "group_id": "cmp_ext_008",
+      "analysis_node_id": "cmp_ext_008",
+      "listed_company_id": null,
+      "parent_company_id": null,
+      "is_seed": false,
+      "status": "canonical",
+      "industry_scope": "lithium_related",
+      "canonical_name_norm": "深圳市比克电池",
+      "observed_mentions": [
+        {
+          "mention": "深圳比克"
+        },
+        {
+          "mention": "比克动力"
+        },
+        {
+          "mention": "比克电池"
+        },
+        {
+          "mention": "深圳市比克电池有限公司"
+        },
+        {
+          "mention": "深圳市比克电池有限公司"
+        }
+      ]
+    },
+    {
+      "company_id": "cmp_ext_009",
+      "canonical_name": "万向一二三股份公司",
+      "full_name": "万向一二三股份公司",
+      "entity_type": "external_group_entity",
+      "group_id": "cmp_ext_009",
+      "analysis_node_id": "cmp_ext_009",
+      "listed_company_id": null,
+      "parent_company_id": null,
+      "is_seed": false,
+      "status": "canonical",
+      "industry_scope": "lithium_related",
+      "canonical_name_norm": "万向一二三股份",
+      "observed_mentions": [
+        {
+          "mention": "万向一二三"
+        },
+        {
+          "mention": "万向集团"
+        },
+        {
+          "mention": "万向一二三股份公司"
+        },
+        {
+          "mention": "万向一二三股份公司"
+        }
+      ]
+    },
+    {
+      "company_id": "cmp_ext_010",
+      "canonical_name": "欣旺达电子股份有限公司",
+      "full_name": "欣旺达电子股份有限公司",
+      "entity_type": "external_listed_company",
+      "group_id": "cmp_ext_010",
+      "analysis_node_id": "cmp_ext_010",
+      "listed_company_id": "cmp_ext_010",
+      "parent_company_id": null,
+      "is_seed": false,
+      "status": "canonical",
+      "industry_scope": "lithium_related",
+      "canonical_name_norm": "欣旺达电子",
+      "observed_mentions": [
+        {
+          "mention": "欣旺达"
+        },
+        {
+          "mention": "欣旺达电子股份有限公司"
+        },
+        {
+          "mention": "欣旺达电子股份有限公司"
+        }
+      ]
+    },
+    {
+      "company_id": "cmp_ext_011",
+      "canonical_name": "蜂巢能源科技股份有限公司",
+      "full_name": "蜂巢能源科技股份有限公司",
+      "entity_type": "external_legal_entity",
+      "group_id": "cmp_ext_011",
+      "analysis_node_id": "cmp_ext_011",
+      "listed_company_id": null,
+      "parent_company_id": null,
+      "is_seed": false,
+      "status": "canonical",
+      "industry_scope": "lithium_related",
+      "canonical_name_norm": "蜂巢能源科技",
+      "observed_mentions": [
+        {
+          "mention": "蜂巢能源"
+        }
+      ]
+    },
+    {
+      "company_id": "cmp_ext_012",
+      "canonical_name": "孚能科技（赣州）股份有限公司",
+      "full_name": "孚能科技（赣州）股份有限公司",
+      "entity_type": "external_listed_company",
+      "group_id": "cmp_ext_012",
+      "analysis_node_id": "cmp_ext_012",
+      "listed_company_id": "cmp_ext_012",
+      "parent_company_id": null,
+      "is_seed": false,
+      "status": "canonical",
+      "industry_scope": "lithium_related",
+      "canonical_name_norm": "孚能科技",
+      "observed_mentions": [
+        {
+          "mention": "孚能科技"
+        }
+      ]
+    },
+    {
+      "company_id": "cmp_ext_013",
+      "canonical_name": "瑞浦兰钧能源股份有限公司",
+      "full_name": "瑞浦兰钧能源股份有限公司",
+      "entity_type": "external_listed_company",
+      "group_id": "cmp_ext_013",
+      "analysis_node_id": "cmp_ext_013",
+      "listed_company_id": "cmp_ext_013",
+      "parent_company_id": null,
+      "is_seed": false,
+      "status": "canonical",
+      "industry_scope": "lithium_related",
+      "canonical_name_norm": "瑞浦兰钧能源",
+      "observed_mentions": [
+        {
+          "mention": "瑞浦能源"
+        },
+        {
+          "mention": "瑞浦兰钧能源股份有限公司"
+        },
+        {
+          "mention": "瑞浦兰钧能源股份有限公司"
+        }
+      ]
+    },
+    {
+      "company_id": "cmp_ext_014",
+      "canonical_name": "浙江南都电源动力股份有限公司",
+      "full_name": "浙江南都电源动力股份有限公司",
+      "entity_type": "external_listed_company",
+      "group_id": "cmp_ext_014",
+      "analysis_node_id": "cmp_ext_014",
+      "listed_company_id": "cmp_ext_014",
+      "parent_company_id": null,
+      "is_seed": false,
+      "status": "canonical",
+      "industry_scope": "lithium_related",
+      "canonical_name_norm": "浙江南都电源动力",
+      "observed_mentions": [
+        {
+          "mention": "南都电池"
+        },
+        {
+          "mention": "南都电源"
+        }
+      ]
+    },
+    {
+      "company_id": "cmp_ext_015",
+      "canonical_name": "贵州振华新材料股份有限公司",
+      "full_name": "贵州振华新材料股份有限公司",
+      "entity_type": "external_listed_company",
+      "group_id": "cmp_ext_015",
+      "analysis_node_id": "cmp_ext_015",
+      "listed_company_id": "cmp_ext_015",
+      "parent_company_id": null,
+      "is_seed": false,
+      "status": "canonical",
+      "industry_scope": "lithium_core",
+      "canonical_name_norm": "贵州振华新材料",
+      "observed_mentions": [
+        {
+          "mention": "振华新材"
+        }
+      ]
+    },
+    {
+      "company_id": "cmp_ext_016",
+      "canonical_name": "天津巴莫科技有限责任公司",
+      "full_name": "天津巴莫科技有限责任公司",
+      "entity_type": "external_legal_entity",
+      "group_id": "cmp_ext_016",
+      "analysis_node_id": "cmp_ext_016",
+      "listed_company_id": null,
+      "parent_company_id": null,
+      "is_seed": false,
+      "status": "canonical",
+      "industry_scope": "lithium_core",
+      "canonical_name_norm": "天津巴莫科技",
+      "observed_mentions": [
+        {
+          "mention": "天津巴莫"
+        },
+        {
+          "mention": "天津巴莫科技有限责任公司"
+        },
+        {
+          "mention": "天津巴莫科技有限责任公司"
+        }
+      ]
+    },
+    {
+      "company_id": "cmp_ext_018",
+      "canonical_name": "上海汽车集团股份有限公司",
+      "full_name": "上海汽车集团股份有限公司",
+      "entity_type": "external_listed_company",
+      "group_id": "cmp_ext_018",
+      "analysis_node_id": "cmp_ext_018",
+      "listed_company_id": "cmp_ext_018",
+      "parent_company_id": null,
+      "is_seed": false,
+      "status": "canonical",
+      "industry_scope": "lithium_related",
+      "canonical_name_norm": "上海汽车",
+      "observed_mentions": [
+        {
+          "mention": "上汽集团"
+        },
+        {
+          "mention": "时代上汽"
+        }
+      ]
+    },
+    {
+      "company_id": "cmp_ext_019",
+      "canonical_name": "松下集团",
+      "full_name": "松下集团",
+      "entity_type": "external_group_entity",
+      "group_id": "cmp_ext_019",
+      "analysis_node_id": "cmp_ext_019",
+      "listed_company_id": null,
+      "parent_company_id": null,
+      "is_seed": false,
+      "status": "canonical",
+      "industry_scope": "lithium_related",
+      "canonical_name_norm": "松下",
+      "observed_mentions": [
+        {
+          "mention": "松下"
+        }
+      ]
+    },
+    {
+      "company_id": "cmp_ext_020",
+      "canonical_name": "株式会社村田制作所",
+      "full_name": "株式会社村田制作所",
+      "entity_type": "external_listed_company",
+      "group_id": "cmp_ext_020",
+      "analysis_node_id": "cmp_ext_020",
+      "listed_company_id": "cmp_ext_020",
+      "parent_company_id": null,
+      "is_seed": false,
+      "status": "canonical",
+      "industry_scope": "lithium_related",
+      "canonical_name_norm": "株式会社村田制作所",
+      "observed_mentions": [
+        {
+          "mention": "村田"
+        }
+      ]
+    },
+    {
+      "company_id": "cmp_ext_021",
+      "canonical_name": "Tesla, Inc.",
+      "full_name": "Tesla, Inc.",
+      "entity_type": "external_listed_company",
+      "group_id": "cmp_ext_021",
+      "analysis_node_id": "cmp_ext_021",
+      "listed_company_id": "cmp_ext_021",
+      "parent_company_id": null,
+      "is_seed": false,
+      "status": "canonical",
+      "industry_scope": "lithium_related",
+      "canonical_name_norm": "teslainc",
+      "observed_mentions": [
+        {
+          "mention": "特斯拉"
+        }
+      ]
+    },
+    {
+      "company_id": "cmp_ext_022",
+      "canonical_name": "Talison Lithium Pty Ltd.",
+      "full_name": "Talison Lithium Pty Ltd.",
+      "entity_type": "external_legal_entity",
+      "group_id": "cmp_ext_022",
+      "analysis_node_id": "cmp_ext_022",
+      "listed_company_id": null,
+      "parent_company_id": null,
+      "is_seed": false,
+      "status": "canonical",
+      "industry_scope": "lithium_core",
+      "canonical_name_norm": "talisonlithiumptyltd",
+      "observed_mentions": [
+        {
+          "mention": "澳大利亚塔力森公司"
+        },
+        {
+          "mention": "塔力森"
+        }
+      ]
+    },
+    {
+      "company_id": "cmp_ext_023",
+      "canonical_name": "SQM S.A.",
+      "full_name": "SQM S.A.",
+      "entity_type": "external_listed_company",
+      "group_id": "cmp_ext_023",
+      "analysis_node_id": "cmp_ext_023",
+      "listed_company_id": "cmp_ext_023",
+      "parent_company_id": null,
+      "is_seed": false,
+      "status": "canonical",
+      "industry_scope": "lithium_core",
+      "canonical_name_norm": "sqmsa",
+      "observed_mentions": [
+        {
+          "mention": "SQM"
+        }
+      ]
+    },
+    {
+      "company_id": "cmp_ext_024",
+      "canonical_name": "Glencore plc",
+      "full_name": "Glencore plc",
+      "entity_type": "external_listed_company",
+      "group_id": "cmp_ext_024",
+      "analysis_node_id": "cmp_ext_024",
+      "listed_company_id": "cmp_ext_024",
+      "parent_company_id": null,
+      "is_seed": false,
+      "status": "canonical",
+      "industry_scope": "lithium_related",
+      "canonical_name_norm": "glencoreplc",
+      "observed_mentions": [
+        {
+          "mention": "嘉能可"
+        }
+      ]
+    },
+    {
+      "company_id": "cmp_ext_025",
+      "canonical_name": "Trafigura Group",
+      "full_name": "Trafigura Group",
+      "entity_type": "external_group_entity",
+      "group_id": "cmp_ext_025",
+      "analysis_node_id": "cmp_ext_025",
+      "listed_company_id": null,
+      "parent_company_id": null,
+      "is_seed": false,
+      "status": "canonical",
+      "industry_scope": "lithium_related",
+      "canonical_name_norm": "trafiguragroup",
+      "observed_mentions": [
+        {
+          "mention": "荷兰托克"
+        },
+        {
+          "mention": "TRAFIGURA PTE.LTD"
+        }
+      ]
+    },
+    {
+      "company_id": "cmp_ext_026",
+      "canonical_name": "青海泰丰先行锂能科技有限公司",
+      "full_name": "青海泰丰先行锂能科技有限公司",
+      "entity_type": "external_legal_entity",
+      "group_id": "cmp_ext_026",
+      "analysis_node_id": "cmp_ext_026",
+      "listed_company_id": null,
+      "parent_company_id": null,
+      "is_seed": false,
+      "status": "canonical",
+      "industry_scope": "lithium_core",
+      "canonical_name_norm": "青海泰丰先行锂能科技",
+      "observed_mentions": [
+        {
+          "mention": "青海泰丰先行锂能科技有限公司"
+        },
+        {
+          "mention": "青海泰丰先行锂能科技有限公司"
+        },
+        {
+          "mention": "泰丰先行"
+        }
+      ]
+    },
+    {
+      "company_id": "cmp_ext_027",
+      "canonical_name": "赣州腾远钴业新材料股份有限公司",
+      "full_name": "赣州腾远钴业新材料股份有限公司",
+      "entity_type": "external_listed_company",
+      "group_id": "cmp_ext_027",
+      "analysis_node_id": "cmp_ext_027",
+      "listed_company_id": "cmp_ext_027",
+      "parent_company_id": null,
+      "is_seed": false,
+      "status": "canonical",
+      "industry_scope": "lithium_related",
+      "canonical_name_norm": "赣州腾远钴业新材料",
+      "observed_mentions": [
+        {
+          "mention": "赣州腾远钴业新材料股份有限公司"
+        },
+        {
+          "mention": "赣州腾远钴业新材料股份有限公司"
+        }
+      ]
+    },
+    {
+      "company_id": "cmp_ext_028",
+      "canonical_name": "中冶瑞木新能源科技有限公司",
+      "full_name": "中冶瑞木新能源科技有限公司",
+      "entity_type": "external_legal_entity",
+      "group_id": "cmp_ext_028",
+      "analysis_node_id": "cmp_ext_028",
+      "listed_company_id": null,
+      "parent_company_id": null,
+      "is_seed": false,
+      "status": "canonical",
+      "industry_scope": "lithium_related",
+      "canonical_name_norm": "中冶瑞木新能源科技",
+      "observed_mentions": [
+        {
+          "mention": "中冶瑞木新能源科技有限公司"
+        },
+        {
+          "mention": "中冶瑞木新能源科技有限公司"
+        }
+      ]
+    },
+    {
+      "company_id": "cmp_ext_029",
+      "canonical_name": "SK Innovation Co., Ltd.",
+      "full_name": "SK Innovation Co., Ltd.",
+      "entity_type": "external_group_entity",
+      "group_id": "cmp_ext_029",
+      "analysis_node_id": "cmp_ext_029",
+      "listed_company_id": null,
+      "parent_company_id": null,
+      "is_seed": false,
+      "status": "canonical",
+      "industry_scope": "lithium_related",
+      "canonical_name_norm": "skinnovationcoltd",
+      "observed_mentions": [
+        {
+          "mention": "SKI"
+        }
+      ]
+    },
+    {
+      "company_id": "cmp_ext_030",
+      "canonical_name": "邦普循环",
+      "full_name": "邦普循环",
+      "entity_type": "external_group_entity",
+      "group_id": "cmp_ext_030",
+      "analysis_node_id": "cmp_ext_030",
+      "listed_company_id": null,
+      "parent_company_id": null,
+      "is_seed": false,
+      "status": "canonical",
+      "industry_scope": "lithium_related",
+      "canonical_name_norm": "邦普循环"
+    },
+    {
+      "company_id": "cmp_ext_031",
+      "canonical_name": "宁波邦普循环科技有限公司",
+      "full_name": "宁波邦普循环科技有限公司",
+      "entity_type": "external_legal_entity",
+      "group_id": "cmp_ext_030",
+      "analysis_node_id": "cmp_ext_030",
+      "listed_company_id": null,
+      "parent_company_id": "cmp_ext_030",
+      "is_seed": false,
+      "status": "canonical",
+      "industry_scope": "lithium_related",
+      "canonical_name_norm": "宁波邦普循环科技",
+      "observed_mentions": [
+        {
+          "mention": "宁波邦普循环科技有限公司"
+        },
+        {
+          "mention": "宁波邦普循环科技有限公司"
+        },
+        {
+          "mention": "宁波邦普"
+        }
+      ]
+    },
+    {
+      "company_id": "cmp_ext_032",
+      "canonical_name": "湖南邦普循环科技有限公司",
+      "full_name": "湖南邦普循环科技有限公司",
+      "entity_type": "external_legal_entity",
+      "group_id": "cmp_ext_030",
+      "analysis_node_id": "cmp_ext_030",
+      "listed_company_id": null,
+      "parent_company_id": "cmp_ext_030",
+      "is_seed": false,
+      "status": "canonical",
+      "industry_scope": "lithium_related",
+      "canonical_name_norm": "湖南邦普循环科技",
+      "observed_mentions": [
+        {
+          "mention": "湖南邦普"
+        },
+        {
+          "mention": "湖南邦普循环科技有限公司"
+        },
+        {
+          "mention": "湖南邦普循环科技有限公司"
+        }
+      ]
+    },
+    {
+      "company_id": "cmp_ext_033",
+      "canonical_name": "北京普莱德新能源电池科技有限公司",
+      "full_name": "北京普莱德新能源电池科技有限公司",
+      "entity_type": "external_legal_entity",
+      "group_id": "cmp_ext_033",
+      "analysis_node_id": "cmp_ext_033",
+      "listed_company_id": null,
+      "parent_company_id": null,
+      "is_seed": false,
+      "status": "canonical",
+      "industry_scope": "lithium_related",
+      "canonical_name_norm": "北京普莱德新能源电池科技",
+      "observed_mentions": [
+        {
+          "mention": "普莱德"
+        }
+      ]
+    },
+    {
+      "company_id": "cmp_ext_034",
+      "canonical_name": "上海时代新能源科技有限公司",
+      "full_name": "上海时代新能源科技有限公司",
+      "entity_type": "external_legal_entity",
+      "group_id": "cmp_ext_034",
+      "analysis_node_id": "cmp_ext_034",
+      "listed_company_id": null,
+      "parent_company_id": null,
+      "is_seed": false,
+      "status": "canonical",
+      "industry_scope": "lithium_related",
+      "canonical_name_norm": "上海时代新能源科技",
+      "observed_mentions": [
+        {
+          "mention": "上海时代新能源科技有限公司"
+        }
+      ]
+    },
+    {
+      "company_id": "cmp_ext_035",
+      "canonical_name": "深圳华为通信技术有限公司",
+      "full_name": "深圳华为通信技术有限公司",
+      "entity_type": "external_legal_entity",
+      "group_id": "cmp_ext_035",
+      "analysis_node_id": "cmp_ext_035",
+      "listed_company_id": null,
+      "parent_company_id": null,
+      "is_seed": false,
+      "status": "canonical",
+      "industry_scope": "unknown",
+      "canonical_name_norm": "深圳华为通信技术",
+      "observed_mentions": [
+        {
+          "mention": "深圳华为通信技术有限公司"
+        },
+        {
+          "mention": "华为公司"
+        }
+      ]
+    },
+    {
+      "company_id": "cmp_sub_001",
+      "canonical_name": "湖南杉杉新材料有限公司",
+      "canonical_name_norm": "湖南杉杉新材料",
+      "full_name": "湖南杉杉新材料有限公司",
+      "entity_type": "subsidiary",
+      "group_id": "cmp_019",
+      "analysis_node_id": "cmp_019",
+      "listed_company_id": "cmp_019",
+      "parent_company_id": "cmp_019",
+      "is_seed": false,
+      "status": "canonical",
+      "industry_scope": "lithium_core",
+      "observed_mentions": [
+        {
+          "mention": "湖南杉杉新材料有限公司"
+        },
+        {
+          "mention": "湖南杉杉新材料有限公司"
+        },
+        {
+          "mention": "湖南杉杉"
+        }
+      ]
+    },
+    {
+      "company_id": "cmp_sub_002",
+      "canonical_name": "湖南杉杉能源科技股份有限公司",
+      "canonical_name_norm": "湖南杉杉能源科技",
+      "full_name": "湖南杉杉能源科技股份有限公司",
+      "entity_type": "subsidiary",
+      "group_id": "cmp_019",
+      "analysis_node_id": "cmp_019",
+      "listed_company_id": "cmp_019",
+      "parent_company_id": "cmp_019",
+      "is_seed": false,
+      "status": "canonical",
+      "industry_scope": "lithium_core",
+      "observed_mentions": [
+        {
+          "mention": "杉杉能源"
+        },
+        {
+          "mention": "湖南杉杉能源科技股份有限公司"
+        },
+        {
+          "mention": "湖南杉杉能源科技股份有限公司"
+        },
+        {
+          "mention": "湖南杉杉能源"
+        }
+      ]
+    },
+    {
+      "company_id": "cmp_sub_003",
+      "canonical_name": "湖南杉杉新能源有限公司",
+      "canonical_name_norm": "湖南杉杉新能源",
+      "full_name": "湖南杉杉新能源有限公司",
+      "entity_type": "subsidiary",
+      "group_id": "cmp_019",
+      "analysis_node_id": "cmp_019",
+      "listed_company_id": "cmp_019",
+      "parent_company_id": "cmp_019",
+      "is_seed": false,
+      "status": "canonical",
+      "industry_scope": "lithium_core",
+      "observed_mentions": [
+        {
+          "mention": "湖南杉杉新能源有限公司"
+        },
+        {
+          "mention": "湖南杉杉新能源有限公司"
+        }
+      ]
+    },
+    {
+      "company_id": "cmp_sub_004",
+      "canonical_name": "上海杉杉科技有限公司",
+      "canonical_name_norm": "上海杉杉科技",
+      "full_name": "上海杉杉科技有限公司",
+      "entity_type": "subsidiary",
+      "group_id": "cmp_019",
+      "analysis_node_id": "cmp_019",
+      "listed_company_id": "cmp_019",
+      "parent_company_id": "cmp_019",
+      "is_seed": false,
+      "status": "canonical",
+      "industry_scope": "lithium_core",
+      "observed_mentions": [
+        {
+          "mention": "上海杉杉科技有限公司"
+        },
+        {
+          "mention": "上海杉杉科技有限公司"
+        }
+      ]
+    },
+    {
+      "company_id": "cmp_sub_005",
+      "canonical_name": "宁波杉杉新材料科技有限公司",
+      "canonical_name_norm": "宁波杉杉新材料科技",
+      "full_name": "宁波杉杉新材料科技有限公司",
+      "entity_type": "subsidiary",
+      "group_id": "cmp_019",
+      "analysis_node_id": "cmp_019",
+      "listed_company_id": "cmp_019",
+      "parent_company_id": "cmp_019",
+      "is_seed": false,
+      "status": "canonical",
+      "industry_scope": "lithium_core"
+    },
+    {
+      "company_id": "cmp_sub_006",
+      "canonical_name": "杉杉能源(宁夏)有限公司",
+      "canonical_name_norm": "杉杉能源",
+      "full_name": "杉杉能源(宁夏)有限公司",
+      "entity_type": "subsidiary",
+      "group_id": "cmp_019",
+      "analysis_node_id": "cmp_019",
+      "listed_company_id": "cmp_019",
+      "parent_company_id": "cmp_019",
+      "is_seed": false,
+      "status": "canonical",
+      "industry_scope": "lithium_core",
+      "observed_mentions": [
+        {
+          "mention": "杉杉能源(宁夏)有限公司"
+        },
+        {
+          "mention": "杉杉能源(宁夏)有限公司"
+        }
+      ]
+    },
+    {
+      "company_id": "cmp_sub_007",
+      "canonical_name": "宁德时代锂动力有限公司",
+      "canonical_name_norm": "宁德时代锂动力",
+      "full_name": "宁德时代锂动力有限公司",
+      "entity_type": "subsidiary",
+      "group_id": "cmp_025",
+      "analysis_node_id": "cmp_025",
+      "listed_company_id": "cmp_025",
+      "parent_company_id": "cmp_025",
+      "is_seed": false,
+      "status": "canonical",
+      "industry_scope": "lithium_core",
+      "observed_mentions": [
+        {
+          "mention": "宁德时代锂动力有限公司"
+        },
+        {
+          "mention": "宁德时代锂动力有限公司"
+        }
+      ]
+    },
+    {
+      "company_id": "cmp_sub_008",
+      "canonical_name": "江苏时代新能源科技有限公司",
+      "canonical_name_norm": "江苏时代新能源科技",
+      "full_name": "江苏时代新能源科技有限公司",
+      "entity_type": "subsidiary",
+      "group_id": "cmp_025",
+      "analysis_node_id": "cmp_025",
+      "listed_company_id": "cmp_025",
+      "parent_company_id": "cmp_025",
+      "is_seed": false,
+      "status": "canonical",
+      "industry_scope": "lithium_core",
+      "observed_mentions": [
+        {
+          "mention": "江苏时代"
+        },
+        {
+          "mention": "江苏时代"
+        }
+      ]
+    },
+    {
+      "company_id": "cmp_sub_009",
+      "canonical_name": "四川时代",
+      "canonical_name_norm": "四川时代",
+      "full_name": "四川时代",
+      "entity_type": "observed_group_node",
+      "group_id": "cmp_025",
+      "analysis_node_id": "cmp_025",
+      "listed_company_id": "cmp_025",
+      "parent_company_id": "cmp_025",
+      "is_seed": false,
+      "status": "observed",
+      "industry_scope": "lithium_core",
+      "observed_mentions": [
+        {
+          "mention": "四川时代"
+        },
+        {
+          "mention": "四川时代"
+        }
+      ]
+    },
+    {
+      "company_id": "cmp_sub_010",
+      "canonical_name": "时代一汽",
+      "canonical_name_norm": "时代一汽",
+      "full_name": "时代一汽",
+      "entity_type": "observed_group_node",
+      "group_id": "cmp_025",
+      "analysis_node_id": "cmp_025",
+      "listed_company_id": "cmp_025",
+      "parent_company_id": "cmp_025",
+      "is_seed": false,
+      "status": "observed",
+      "industry_scope": "lithium_core",
+      "observed_mentions": [
+        {
+          "mention": "时代一汽"
+        },
+        {
+          "mention": "时代一汽"
+        }
+      ]
+    },
+    {
+      "company_id": "cmp_sub_011",
+      "canonical_name": "时代上汽",
+      "canonical_name_norm": "时代上汽",
+      "full_name": "时代上汽",
+      "entity_type": "observed_group_node",
+      "group_id": "cmp_025",
+      "analysis_node_id": "cmp_025",
+      "listed_company_id": "cmp_025",
+      "parent_company_id": "cmp_025",
+      "is_seed": false,
+      "status": "observed",
+      "industry_scope": "lithium_core",
+      "observed_mentions": [
+        {
+          "mention": "时代上汽"
+        },
+        {
+          "mention": "时代上汽"
+        }
+      ]
+    },
+    {
+      "company_id": "cmp_sub_012",
+      "canonical_name": "福鼎时代",
+      "canonical_name_norm": "福鼎时代",
+      "full_name": "福鼎时代",
+      "entity_type": "observed_group_node",
+      "group_id": "cmp_025",
+      "analysis_node_id": "cmp_025",
+      "listed_company_id": "cmp_025",
+      "parent_company_id": "cmp_025",
+      "is_seed": false,
+      "status": "observed",
+      "industry_scope": "lithium_core",
+      "observed_mentions": [
+        {
+          "mention": "福鼎时代"
+        },
+        {
+          "mention": "福鼎时代"
+        }
+      ]
+    },
+    {
+      "company_id": "cmp_sub_013",
+      "canonical_name": "蕉城时代",
+      "canonical_name_norm": "蕉城时代",
+      "full_name": "蕉城时代",
+      "entity_type": "observed_group_node",
+      "group_id": "cmp_025",
+      "analysis_node_id": "cmp_025",
+      "listed_company_id": "cmp_025",
+      "parent_company_id": "cmp_025",
+      "is_seed": false,
+      "status": "observed",
+      "industry_scope": "lithium_core",
+      "observed_mentions": [
+        {
+          "mention": "蕉城时代"
+        },
+        {
+          "mention": "蕉城时代"
+        }
+      ]
+    },
+    {
+      "company_id": "cmp_sub_014",
+      "canonical_name": "宁都县赣锋锂业有限公司",
+      "canonical_name_norm": "宁都县赣锋锂业",
+      "full_name": "宁都县赣锋锂业有限公司",
+      "entity_type": "subsidiary",
+      "group_id": "cmp_002",
+      "analysis_node_id": "cmp_002",
+      "listed_company_id": "cmp_002",
+      "parent_company_id": "cmp_002",
+      "is_seed": false,
+      "status": "canonical",
+      "industry_scope": "lithium_core",
+      "observed_mentions": [
+        {
+          "mention": "宁都县赣锋锂业有限公司"
+        },
+        {
+          "mention": "宁都县赣锋锂业有限公司"
+        }
+      ]
+    },
+    {
+      "company_id": "cmp_sub_015",
+      "canonical_name": "新余赣锋有机锂有限公司",
+      "canonical_name_norm": "新余赣锋有机锂",
+      "full_name": "新余赣锋有机锂有限公司",
+      "entity_type": "subsidiary",
+      "group_id": "cmp_002",
+      "analysis_node_id": "cmp_002",
+      "listed_company_id": "cmp_002",
+      "parent_company_id": "cmp_002",
+      "is_seed": false,
+      "status": "canonical",
+      "industry_scope": "lithium_core",
+      "observed_mentions": [
+        {
+          "mention": "新余赣锋有机锂有限公司"
+        },
+        {
+          "mention": "新余赣锋有机锂有限公司"
+        }
+      ]
+    },
+    {
+      "company_id": "cmp_sub_016",
+      "canonical_name": "江西赣锋电池科技有限公司",
+      "canonical_name_norm": "江西赣锋电池科技",
+      "full_name": "江西赣锋电池科技有限公司",
+      "entity_type": "subsidiary",
+      "group_id": "cmp_002",
+      "analysis_node_id": "cmp_002",
+      "listed_company_id": "cmp_002",
+      "parent_company_id": "cmp_002",
+      "is_seed": false,
+      "status": "canonical",
+      "industry_scope": "lithium_core",
+      "observed_mentions": [
+        {
+          "mention": "江西赣锋电池科技有限公司"
+        },
+        {
+          "mention": "江西赣锋电池科技有限公司"
+        }
+      ]
+    },
+    {
+      "company_id": "cmp_sub_017",
+      "canonical_name": "江西赣锋锂电科技有限公司",
+      "canonical_name_norm": "江西赣锋锂电科技",
+      "full_name": "江西赣锋锂电科技有限公司",
+      "entity_type": "subsidiary",
+      "group_id": "cmp_002",
+      "analysis_node_id": "cmp_002",
+      "listed_company_id": "cmp_002",
+      "parent_company_id": "cmp_002",
+      "is_seed": false,
+      "status": "canonical",
+      "industry_scope": "lithium_core",
+      "observed_mentions": [
+        {
+          "mention": "赣锋锂电"
+        },
+        {
+          "mention": "江西赣锋锂电科技有限公司"
+        },
+        {
+          "mention": "江西赣锋锂电科技有限公司"
+        }
+      ]
+    },
+    {
+      "company_id": "cmp_sub_018",
+      "canonical_name": "江西赣锋循环科技有限公司",
+      "canonical_name_norm": "江西赣锋循环科技",
+      "full_name": "江西赣锋循环科技有限公司",
+      "entity_type": "subsidiary",
+      "group_id": "cmp_002",
+      "analysis_node_id": "cmp_002",
+      "listed_company_id": "cmp_002",
+      "parent_company_id": "cmp_002",
+      "is_seed": false,
+      "status": "canonical",
+      "industry_scope": "lithium_core",
+      "observed_mentions": [
+        {
+          "mention": "江西赣锋循环科技有限公司"
+        },
+        {
+          "mention": "江西赣锋循环科技有限公司"
+        }
+      ]
+    },
+    {
+      "company_id": "cmp_sub_019",
+      "canonical_name": "深圳市比亚迪供应链管理有限公司",
+      "canonical_name_norm": "深圳市比亚迪供应链管理",
+      "full_name": "深圳市比亚迪供应链管理有限公司",
+      "entity_type": "subsidiary",
+      "group_id": "cmp_026",
+      "analysis_node_id": "cmp_026",
+      "listed_company_id": "cmp_026",
+      "parent_company_id": "cmp_026",
+      "is_seed": false,
+      "status": "canonical",
+      "industry_scope": "lithium_core",
+      "observed_mentions": [
+        {
+          "mention": "深圳市比亚迪供应链管理有限公司"
+        },
+        {
+          "mention": "深圳市比亚迪供应链管理有限公司"
+        }
+      ]
+    },
+    {
+      "company_id": "cmp_sub_020",
+      "canonical_name": "惠州比亚迪电池有限公司",
+      "canonical_name_norm": "惠州比亚迪电池",
+      "full_name": "惠州比亚迪电池有限公司",
+      "entity_type": "subsidiary",
+      "group_id": "cmp_026",
+      "analysis_node_id": "cmp_026",
+      "listed_company_id": "cmp_026",
+      "parent_company_id": "cmp_026",
+      "is_seed": false,
+      "status": "canonical",
+      "industry_scope": "lithium_core",
+      "observed_mentions": [
+        {
+          "mention": "惠州比亚迪电池有限公司"
+        },
+        {
+          "mention": "惠州比亚迪电池有限公司"
+        },
+        {
+          "mention": "惠州比亚迪"
+        }
+      ]
+    },
+    {
+      "company_id": "cmp_sub_021",
+      "canonical_name": "深圳市比亚迪锂电池有限公司",
+      "canonical_name_norm": "深圳市比亚迪锂电池",
+      "full_name": "深圳市比亚迪锂电池有限公司",
+      "entity_type": "subsidiary",
+      "group_id": "cmp_026",
+      "analysis_node_id": "cmp_026",
+      "listed_company_id": "cmp_026",
+      "parent_company_id": "cmp_026",
+      "is_seed": false,
+      "status": "canonical",
+      "industry_scope": "lithium_core",
+      "observed_mentions": [
+        {
+          "mention": "比亚迪锂电池"
+        },
+        {
+          "mention": "深圳市比亚迪锂电池有限公司"
+        },
+        {
+          "mention": "深圳市比亚迪锂电池有限公司"
+        }
+      ]
+    },
+    {
+      "company_id": "cmp_sub_022",
+      "canonical_name": "惠州比亚迪实业有限公司",
+      "canonical_name_norm": "惠州比亚迪实业",
+      "full_name": "惠州比亚迪实业有限公司",
+      "entity_type": "subsidiary",
+      "group_id": "cmp_026",
+      "analysis_node_id": "cmp_026",
+      "listed_company_id": "cmp_026",
+      "parent_company_id": "cmp_026",
+      "is_seed": false,
+      "status": "canonical",
+      "industry_scope": "lithium_core",
+      "observed_mentions": [
+        {
+          "mention": "惠州比亚迪实业有限公司"
+        },
+        {
+          "mention": "惠州比亚迪实业有限公司"
+        }
+      ]
+    },
+    {
+      "company_id": "cmp_sub_023",
+      "canonical_name": "深圳比亚迪汽车工业有限公司",
+      "canonical_name_norm": "深圳比亚迪汽车工业",
+      "full_name": "深圳比亚迪汽车工业有限公司",
+      "entity_type": "subsidiary",
+      "group_id": "cmp_026",
+      "analysis_node_id": "cmp_026",
+      "listed_company_id": "cmp_026",
+      "parent_company_id": "cmp_026",
+      "is_seed": false,
+      "status": "canonical",
+      "industry_scope": "lithium_core"
+    },
+    {
+      "company_id": "cmp_sub_024",
+      "canonical_name": "江西紫宸",
+      "canonical_name_norm": "江西紫宸",
+      "full_name": "江西紫宸",
+      "entity_type": "subsidiary",
+      "group_id": "cmp_018",
+      "analysis_node_id": "cmp_018",
+      "listed_company_id": "cmp_018",
+      "parent_company_id": "cmp_018",
+      "is_seed": false,
+      "status": "canonical",
+      "industry_scope": "lithium_core",
+      "observed_mentions": [
+        {
+          "mention": "江西紫宸"
+        },
+        {
+          "mention": "江西紫宸"
+        }
+      ]
+    },
+    {
+      "company_id": "cmp_sub_025",
+      "canonical_name": "华友衢州",
+      "canonical_name_norm": "华友衢州",
+      "full_name": "华友衢州",
+      "entity_type": "observed_group_node",
+      "group_id": "cmp_010",
+      "analysis_node_id": "cmp_010",
+      "listed_company_id": "cmp_010",
+      "parent_company_id": "cmp_010",
+      "is_seed": false,
+      "status": "observed",
+      "industry_scope": "lithium_core",
+      "observed_mentions": [
+        {
+          "mention": "华友衢州"
+        },
+        {
+          "mention": "华友衢州"
+        }
+      ]
+    },
+    {
+      "company_id": "cmp_sub_026",
+      "canonical_name": "青海时代新能源科技有限公司",
+      "canonical_name_norm": "青海时代新能源科技",
+      "full_name": "青海时代新能源科技有限公司",
+      "entity_type": "subsidiary",
+      "group_id": "cmp_025",
+      "analysis_node_id": "cmp_025",
+      "listed_company_id": "cmp_025",
+      "parent_company_id": "cmp_025",
+      "is_seed": false,
+      "status": "canonical",
+      "industry_scope": "lithium_core"
+    },
+    {
+      "company_id": "cmp_sub_027",
+      "canonical_name": "成都天齐锂业有限公司",
+      "canonical_name_norm": "成都天齐锂业",
+      "full_name": "成都天齐锂业有限公司",
+      "entity_type": "subsidiary",
+      "group_id": "cmp_001",
+      "analysis_node_id": "cmp_001",
+      "listed_company_id": "cmp_001",
+      "parent_company_id": "cmp_001",
+      "is_seed": false,
+      "status": "canonical",
+      "industry_scope": "lithium_core"
+    },
+    {
+      "company_id": "cmp_sub_028",
+      "canonical_name": "荆门市格林美新材料有限公司",
+      "canonical_name_norm": "荆门市格林美新材料",
+      "full_name": "荆门市格林美新材料有限公司",
+      "entity_type": "subsidiary",
+      "group_id": "cmp_008",
+      "analysis_node_id": "cmp_008",
+      "listed_company_id": "cmp_008",
+      "parent_company_id": "cmp_008",
+      "is_seed": false,
+      "status": "canonical",
+      "industry_scope": "lithium_core"
+    },
+    {
+      "company_id": "cmp_sub_029",
+      "canonical_name": "衢州华友钴新材料有限公司",
+      "canonical_name_norm": "衢州华友钴新材料",
+      "full_name": "衢州华友钴新材料有限公司",
+      "entity_type": "subsidiary",
+      "group_id": "cmp_010",
+      "analysis_node_id": "cmp_010",
+      "listed_company_id": "cmp_010",
+      "parent_company_id": "cmp_010",
+      "is_seed": false,
+      "status": "canonical",
+      "industry_scope": "lithium_core"
+    },
+    {
+      "company_id": "cmp_sub_030",
+      "canonical_name": "合肥国轩高科动力能源有限公司",
+      "canonical_name_norm": "合肥国轩高科动力能源",
+      "full_name": "合肥国轩高科动力能源有限公司",
+      "entity_type": "subsidiary",
+      "group_id": "cmp_028",
+      "analysis_node_id": "cmp_028",
+      "listed_company_id": "cmp_028",
+      "parent_company_id": "cmp_028",
+      "is_seed": false,
+      "status": "canonical",
+      "industry_scope": "downstream"
+    },
+    {
+      "company_id": "cmp_ext_036",
+      "canonical_name": "深圳市科达利实业股份有限公司",
+      "canonical_name_norm": "深圳市科达利实业",
+      "full_name": "深圳市科达利实业股份有限公司",
+      "entity_type": "external_listed_company",
+      "group_id": "cmp_ext_036",
+      "analysis_node_id": "cmp_ext_036",
+      "listed_company_id": "cmp_ext_036",
+      "parent_company_id": null,
+      "is_seed": false,
+      "status": "canonical",
+      "industry_scope": "lithium_related"
+    },
+    {
+      "company_id": "cmp_ext_037",
+      "canonical_name": "山东瑞福锂业有限公司",
+      "canonical_name_norm": "山东瑞福锂业",
+      "full_name": "山东瑞福锂业有限公司",
+      "entity_type": "external_legal_entity",
+      "group_id": "cmp_ext_037",
+      "analysis_node_id": "cmp_ext_037",
+      "listed_company_id": null,
+      "parent_company_id": null,
+      "is_seed": false,
+      "status": "canonical",
+      "industry_scope": "lithium_core"
+    },
+    {
+      "company_id": "cmp_ext_038",
+      "canonical_name": "司祈曼(上海)化工有限公司",
+      "canonical_name_norm": "司祈曼上海化工",
+      "full_name": "司祈曼(上海)化工有限公司",
+      "entity_type": "external_legal_entity",
+      "group_id": "cmp_ext_038",
+      "analysis_node_id": "cmp_ext_038",
+      "listed_company_id": null,
+      "parent_company_id": null,
+      "is_seed": false,
+      "status": "canonical",
+      "industry_scope": "lithium_core"
+    },
+    {
+      "company_id": "cmp_ext_039",
+      "canonical_name": "富美实(张家港)特殊化学品有限公司",
+      "canonical_name_norm": "富美实张家港特殊化学品",
+      "full_name": "富美实(张家港)特殊化学品有限公司",
+      "entity_type": "external_legal_entity",
+      "group_id": "cmp_ext_039",
+      "analysis_node_id": "cmp_ext_039",
+      "listed_company_id": null,
+      "parent_company_id": null,
+      "is_seed": false,
+      "status": "canonical",
+      "industry_scope": "lithium_core"
+    },
+    {
+      "company_id": "cmp_ext_040",
+      "canonical_name": "青海东台吉乃尔锂资源股份有限公司",
+      "canonical_name_norm": "青海东台吉乃尔锂资源",
+      "full_name": "青海东台吉乃尔锂资源股份有限公司",
+      "entity_type": "external_legal_entity",
+      "group_id": "cmp_ext_040",
+      "analysis_node_id": "cmp_ext_040",
+      "listed_company_id": null,
+      "parent_company_id": null,
+      "is_seed": false,
+      "status": "canonical",
+      "industry_scope": "lithium_core"
+    },
+    {
+      "company_id": "cmp_ext_041",
+      "canonical_name": "深圳市联赢激光股份有限公司",
+      "canonical_name_norm": "深圳市联赢激光",
+      "full_name": "深圳市联赢激光股份有限公司",
+      "entity_type": "external_listed_company",
+      "group_id": "cmp_ext_041",
+      "analysis_node_id": "cmp_ext_041",
+      "listed_company_id": "cmp_ext_041",
+      "parent_company_id": null,
+      "is_seed": false,
+      "status": "canonical",
+      "industry_scope": "lithium_related"
+    },
+    {
+      "company_id": "cmp_sub_031",
+      "canonical_name": "湖北亿纬动力有限公司",
+      "canonical_name_norm": "湖北亿纬动力",
+      "full_name": "湖北亿纬动力有限公司",
+      "entity_type": "subsidiary",
+      "group_id": "cmp_027",
+      "analysis_node_id": "cmp_027",
+      "listed_company_id": "cmp_027",
+      "parent_company_id": "cmp_027",
+      "is_seed": false,
+      "status": "canonical",
+      "industry_scope": "downstream"
+    },
+    {
+      "company_id": "cmp_sub_032",
+      "canonical_name": "松下能源(无锡)有限公司",
+      "canonical_name_norm": "松下能源无锡",
+      "full_name": "松下能源(无锡)有限公司",
+      "entity_type": "subsidiary",
+      "group_id": "cmp_ext_019",
+      "analysis_node_id": "cmp_ext_019",
+      "listed_company_id": "cmp_ext_019",
+      "parent_company_id": "cmp_ext_019",
+      "is_seed": false,
+      "status": "canonical",
+      "industry_scope": "lithium_related"
+    },
+    {
+      "company_id": "cmp_ext_042",
+      "canonical_name": "广东天劲新能源科技股份有限公司",
+      "canonical_name_norm": "广东天劲新能源科技",
+      "full_name": "广东天劲新能源科技股份有限公司",
+      "entity_type": "external_legal_entity",
+      "group_id": "cmp_ext_042",
+      "analysis_node_id": "cmp_ext_042",
+      "listed_company_id": null,
+      "parent_company_id": null,
+      "is_seed": false,
+      "status": "canonical",
+      "industry_scope": "lithium_related"
+    },
+    {
+      "company_id": "cmp_ext_043",
+      "canonical_name": "江西金辉锂业有限公司",
+      "canonical_name_norm": "江西金辉锂业",
+      "full_name": "江西金辉锂业有限公司",
+      "entity_type": "external_legal_entity",
+      "group_id": "cmp_ext_043",
+      "analysis_node_id": "cmp_ext_043",
+      "listed_company_id": null,
+      "parent_company_id": null,
+      "is_seed": false,
+      "status": "canonical",
+      "industry_scope": "lithium_core"
+    },
+    {
+      "company_id": "cmp_sub_033",
+      "canonical_name": "四川雅化锂业科技有限公司",
+      "canonical_name_norm": "四川雅化锂业科技",
+      "full_name": "四川雅化锂业科技有限公司",
+      "entity_type": "subsidiary",
+      "group_id": "cmp_006",
+      "analysis_node_id": "cmp_006",
+      "listed_company_id": "cmp_006",
+      "parent_company_id": "cmp_006",
+      "is_seed": false,
+      "status": "canonical",
+      "industry_scope": "lithium_core"
+    }
+  ]
+}

@@ -1,0 +1,1285 @@
+{
+  "aliases": [
+    {
+      "alias": "四川天齐锂业股份有限公司",
+      "alias_norm": "四川天齐锂业",
+      "company_id": "cmp_001",
+      "alias_type": "historical_name",
+      "confidence": 0.95
+    },
+    {
+      "alias": "赣锋",
+      "alias_norm": "赣锋",
+      "company_id": "cmp_002",
+      "alias_type": "short_name",
+      "confidence": 0.98
+    },
+    {
+      "alias": "赣锋锂业",
+      "alias_norm": "赣锋锂业",
+      "company_id": "cmp_002",
+      "alias_type": "short_name",
+      "confidence": 0.98
+    },
+    {
+      "alias": "广州路翔股份有限公司",
+      "alias_norm": "广州路翔",
+      "company_id": "cmp_003",
+      "alias_type": "short_name",
+      "confidence": 0.98
+    },
+    {
+      "alias": "融捷股份",
+      "alias_norm": "融捷股份",
+      "company_id": "cmp_003",
+      "alias_type": "short_name",
+      "confidence": 0.98
+    },
+    {
+      "alias": "盐湖工业",
+      "alias_norm": "盐湖工业",
+      "company_id": "cmp_004",
+      "alias_type": "short_name",
+      "confidence": 0.98
+    },
+    {
+      "alias": "盐湖股份",
+      "alias_norm": "盐湖股份",
+      "company_id": "cmp_004",
+      "alias_type": "short_name",
+      "confidence": 0.98
+    },
+    {
+      "alias": "青海盐湖",
+      "alias_norm": "青海盐湖",
+      "company_id": "cmp_004",
+      "alias_type": "short_name",
+      "confidence": 0.98
+    },
+    {
+      "alias": "藏格",
+      "alias_norm": "藏格",
+      "company_id": "cmp_005",
+      "alias_type": "short_name",
+      "confidence": 0.98
+    },
+    {
+      "alias": "金谷源",
+      "alias_norm": "金谷源",
+      "company_id": "cmp_005",
+      "alias_type": "short_name",
+      "confidence": 0.98
+    },
+    {
+      "alias": "金谷源控股股份有限公司",
+      "alias_norm": "金谷源控股",
+      "company_id": "cmp_005",
+      "alias_type": "historical_name",
+      "confidence": 0.95
+    },
+    {
+      "alias": "雅化集团",
+      "alias_norm": "雅化",
+      "company_id": "cmp_006",
+      "alias_type": "short_name",
+      "confidence": 0.98
+    },
+    {
+      "alias": "雅化实业",
+      "alias_norm": "雅化实业",
+      "company_id": "cmp_006",
+      "alias_type": "short_name",
+      "confidence": 0.98
+    },
+    {
+      "alias": "雅化股份",
+      "alias_norm": "雅化股份",
+      "company_id": "cmp_006",
+      "alias_type": "short_name",
+      "confidence": 0.98
+    },
+    {
+      "alias": "威华",
+      "alias_norm": "威华",
+      "company_id": "cmp_007",
+      "alias_type": "short_name",
+      "confidence": 0.98
+    },
+    {
+      "alias": "威华股份",
+      "alias_norm": "威华股份",
+      "company_id": "cmp_007",
+      "alias_type": "short_name",
+      "confidence": 0.98
+    },
+    {
+      "alias": "广东威华股份有限公司",
+      "alias_norm": "广东威华",
+      "company_id": "cmp_007",
+      "alias_type": "historical_name",
+      "confidence": 0.95
+    },
+    {
+      "alias": "深圳市格林美高新技术股份有限公司",
+      "alias_norm": "深圳市格林美高新技术",
+      "company_id": "cmp_008",
+      "alias_type": "short_name",
+      "confidence": 0.98
+    },
+    {
+      "alias": "中伟新材",
+      "alias_norm": "中伟新材",
+      "company_id": "cmp_009",
+      "alias_type": "short_name",
+      "confidence": 0.98
+    },
+    {
+      "alias": "中伟股份",
+      "alias_norm": "中伟股份",
+      "company_id": "cmp_009",
+      "alias_type": "short_name",
+      "confidence": 0.98
+    },
+    {
+      "alias": "华友",
+      "alias_norm": "华友",
+      "company_id": "cmp_010",
+      "alias_type": "short_name",
+      "confidence": 0.98
+    },
+    {
+      "alias": "华友钴业",
+      "alias_norm": "华友钴业",
+      "company_id": "cmp_010",
+      "alias_type": "short_name",
+      "confidence": 0.98
+    },
+    {
+      "alias": "宁波容百",
+      "alias_norm": "宁波容百",
+      "company_id": "cmp_011",
+      "alias_type": "short_name",
+      "confidence": 0.98
+    },
+    {
+      "alias": "容百科技",
+      "alias_norm": "容百科技",
+      "company_id": "cmp_011",
+      "alias_type": "short_name",
+      "confidence": 0.98
+    },
+    {
+      "alias": "当升材料",
+      "alias_norm": "当升材料",
+      "company_id": "cmp_012",
+      "alias_type": "short_name",
+      "confidence": 0.98
+    },
+    {
+      "alias": "当升科技",
+      "alias_norm": "当升科技",
+      "company_id": "cmp_012",
+      "alias_type": "short_name",
+      "confidence": 0.98
+    },
+    {
+      "alias": "五矿新能",
+      "alias_norm": "五矿新能",
+      "company_id": "cmp_013",
+      "alias_type": "short_name",
+      "confidence": 0.98
+    },
+    {
+      "alias": "湖南长远锂科股份有限公司",
+      "alias_norm": "湖南长远锂科",
+      "company_id": "cmp_013",
+      "alias_type": "historical_name",
+      "confidence": 0.95
+    },
+    {
+      "alias": "长远锂科",
+      "alias_norm": "长远锂科",
+      "company_id": "cmp_013",
+      "alias_type": "short_name",
+      "confidence": 0.98
+    },
+    {
+      "alias": "湖南裕能",
+      "alias_norm": "湖南裕能",
+      "company_id": "cmp_014",
+      "alias_type": "short_name",
+      "confidence": 0.98
+    },
+    {
+      "alias": "裕能",
+      "alias_norm": "裕能",
+      "company_id": "cmp_014",
+      "alias_type": "short_name",
+      "confidence": 0.98
+    },
+    {
+      "alias": "德方纳米",
+      "alias_norm": "德方纳米",
+      "company_id": "cmp_015",
+      "alias_type": "short_name",
+      "confidence": 0.98
+    },
+    {
+      "alias": "万润新能",
+      "alias_norm": "万润新能",
+      "company_id": "cmp_016",
+      "alias_type": "short_name",
+      "confidence": 0.98
+    },
+    {
+      "alias": "万润新能源",
+      "alias_norm": "万润新能源",
+      "company_id": "cmp_016",
+      "alias_type": "short_name",
+      "confidence": 0.98
+    },
+    {
+      "alias": "贝特瑞",
+      "alias_norm": "贝特瑞",
+      "company_id": "cmp_017",
+      "alias_type": "short_name",
+      "confidence": 0.98
+    },
+    {
+      "alias": "璞泰来",
+      "alias_norm": "璞泰来",
+      "company_id": "cmp_018",
+      "alias_type": "short_name",
+      "confidence": 0.98
+    },
+    {
+      "alias": "宁波杉杉股份有限公司",
+      "alias_norm": "宁波杉杉",
+      "company_id": "cmp_019",
+      "alias_type": "historical_name",
+      "confidence": 0.95
+    },
+    {
+      "alias": "宁波杉杉股份",
+      "alias_norm": "宁波杉杉股份",
+      "company_id": "cmp_019",
+      "alias_type": "short_name",
+      "confidence": 0.98
+    },
+    {
+      "alias": "杉杉股份",
+      "alias_norm": "杉杉股份",
+      "company_id": "cmp_019",
+      "alias_type": "short_name",
+      "confidence": 0.98
+    },
+    {
+      "alias": "云南创新新材料股份有限公司",
+      "alias_norm": "云南创新新材料",
+      "company_id": "cmp_020",
+      "alias_type": "historical_name",
+      "confidence": 0.95
+    },
+    {
+      "alias": "恩捷新材",
+      "alias_norm": "恩捷新材",
+      "company_id": "cmp_020",
+      "alias_type": "short_name",
+      "confidence": 0.98
+    },
+    {
+      "alias": "恩捷股份",
+      "alias_norm": "恩捷股份",
+      "company_id": "cmp_020",
+      "alias_type": "short_name",
+      "confidence": 0.98
+    },
+    {
+      "alias": "星源材质",
+      "alias_norm": "星源材质",
+      "company_id": "cmp_021",
+      "alias_type": "short_name",
+      "confidence": 0.98
+    },
+    {
+      "alias": "天赐材料",
+      "alias_norm": "天赐材料",
+      "company_id": "cmp_022",
+      "alias_type": "short_name",
+      "confidence": 0.98
+    },
+    {
+      "alias": "新宙邦",
+      "alias_norm": "新宙邦",
+      "company_id": "cmp_023",
+      "alias_type": "short_name",
+      "confidence": 0.98
+    },
+    {
+      "alias": "多氟多",
+      "alias_norm": "多氟多",
+      "company_id": "cmp_024",
+      "alias_type": "short_name",
+      "confidence": 0.98
+    },
+    {
+      "alias": "多氟多化工股份有限公司",
+      "alias_norm": "多氟多化工",
+      "company_id": "cmp_024",
+      "alias_type": "historical_name",
+      "confidence": 0.95
+    },
+    {
+      "alias": "CATL",
+      "alias_norm": "catl",
+      "company_id": "cmp_025",
+      "alias_type": "english_name",
+      "confidence": 0.98
+    },
+    {
+      "alias": "宁德时代",
+      "alias_norm": "宁德时代",
+      "company_id": "cmp_025",
+      "alias_type": "short_name",
+      "confidence": 0.98
+    },
+    {
+      "alias": "BYD",
+      "alias_norm": "byd",
+      "company_id": "cmp_026",
+      "alias_type": "english_name",
+      "confidence": 0.98
+    },
+    {
+      "alias": "深圳比亚迪",
+      "alias_norm": "深圳比亚迪",
+      "company_id": "cmp_026",
+      "alias_type": "short_name",
+      "confidence": 0.98
+    },
+    {
+      "alias": "EVE Energy",
+      "alias_norm": "eveenergy",
+      "company_id": "cmp_027",
+      "alias_type": "english_name",
+      "confidence": 0.98
+    },
+    {
+      "alias": "亿纬",
+      "alias_norm": "亿纬",
+      "company_id": "cmp_027",
+      "alias_type": "short_name",
+      "confidence": 0.98
+    },
+    {
+      "alias": "亿纬锂能",
+      "alias_norm": "亿纬锂能",
+      "company_id": "cmp_027",
+      "alias_type": "short_name",
+      "confidence": 0.98
+    },
+    {
+      "alias": "东源电器",
+      "alias_norm": "东源电器",
+      "company_id": "cmp_028",
+      "alias_type": "short_name",
+      "confidence": 0.98
+    },
+    {
+      "alias": "国轩",
+      "alias_norm": "国轩",
+      "company_id": "cmp_028",
+      "alias_type": "short_name",
+      "confidence": 0.98
+    },
+    {
+      "alias": "江苏东源电器集团股份有限公司",
+      "alias_norm": "江苏东源电器",
+      "company_id": "cmp_028",
+      "alias_type": "historical_name",
+      "confidence": 0.95
+    },
+    {
+      "alias": "CALB",
+      "alias_norm": "calb",
+      "company_id": "cmp_029",
+      "alias_type": "english_name",
+      "confidence": 0.98
+    },
+    {
+      "alias": "中创新航",
+      "alias_norm": "中创新航",
+      "company_id": "cmp_029",
+      "alias_type": "short_name",
+      "confidence": 0.98
+    },
+    {
+      "alias": "中創新航科技股份有限公司",
+      "alias_norm": "中創新航科技",
+      "company_id": "cmp_029",
+      "alias_type": "historical_name",
+      "confidence": 0.95
+    },
+    {
+      "company_id": "cmp_029",
+      "alias": "中航锂电",
+      "alias_type": "historical_name",
+      "confidence": 0.99,
+      "alias_norm": "中航锂电"
+    },
+    {
+      "alias": "NIO",
+      "alias_norm": "nio",
+      "company_id": "cmp_030",
+      "alias_type": "english_name",
+      "confidence": 0.98
+    },
+    {
+      "alias": "蔚来",
+      "alias_norm": "蔚来",
+      "company_id": "cmp_030",
+      "alias_type": "short_name",
+      "confidence": 0.98
+    },
+    {
+      "alias": "Li Auto",
+      "alias_norm": "liauto",
+      "company_id": "cmp_031",
+      "alias_type": "english_name",
+      "confidence": 0.98
+    },
+    {
+      "alias": "理想",
+      "alias_norm": "理想",
+      "company_id": "cmp_031",
+      "alias_type": "short_name",
+      "confidence": 0.98
+    },
+    {
+      "alias": "理想汽车",
+      "alias_norm": "理想汽车",
+      "company_id": "cmp_031",
+      "alias_type": "short_name",
+      "confidence": 0.98
+    },
+    {
+      "alias": "XPeng",
+      "alias_norm": "xpeng",
+      "company_id": "cmp_032",
+      "alias_type": "english_name",
+      "confidence": 0.98
+    },
+    {
+      "alias": "小鵬汽車",
+      "alias_norm": "小鵬汽車",
+      "company_id": "cmp_032",
+      "alias_type": "short_name",
+      "confidence": 0.98
+    },
+    {
+      "alias": "小鹏",
+      "alias_norm": "小鹏",
+      "company_id": "cmp_032",
+      "alias_type": "short_name",
+      "confidence": 0.98
+    },
+    {
+      "alias": "小鹏汽车",
+      "alias_norm": "小鹏汽车",
+      "company_id": "cmp_032",
+      "alias_type": "short_name",
+      "confidence": 0.98
+    },
+    {
+      "alias": "GAC",
+      "alias_norm": "gac",
+      "company_id": "cmp_033",
+      "alias_type": "english_name",
+      "confidence": 0.98
+    },
+    {
+      "alias": "广汽",
+      "alias_norm": "广汽",
+      "company_id": "cmp_033",
+      "alias_type": "short_name",
+      "confidence": 0.98
+    },
+    {
+      "company_id": "cmp_033",
+      "alias": "时代广汽",
+      "alias_type": "affiliated_brand",
+      "confidence": 0.95,
+      "alias_norm": "时代广汽"
+    },
+    {
+      "alias": "Geely",
+      "alias_norm": "geely",
+      "company_id": "cmp_034",
+      "alias_type": "english_name",
+      "confidence": 0.98
+    },
+    {
+      "alias": "吉利",
+      "alias_norm": "吉利",
+      "company_id": "cmp_034",
+      "alias_type": "short_name",
+      "confidence": 0.98
+    },
+    {
+      "alias": "吉利汽车",
+      "alias_norm": "吉利汽车",
+      "company_id": "cmp_034",
+      "alias_type": "short_name",
+      "confidence": 0.98
+    },
+    {
+      "company_id": "cmp_ext_001",
+      "alias": "LG Chem",
+      "alias_type": "english_name",
+      "confidence": 0.99,
+      "alias_norm": "lgchem"
+    },
+    {
+      "company_id": "cmp_ext_001",
+      "alias": "LG Chem, Ltd.",
+      "alias_type": "english_name",
+      "confidence": 0.99,
+      "alias_norm": "lgchemltd"
+    },
+    {
+      "company_id": "cmp_ext_001",
+      "alias": "LG化学",
+      "alias_type": "short_name",
+      "confidence": 0.99,
+      "alias_norm": "lg化学"
+    },
+    {
+      "company_id": "cmp_ext_001",
+      "alias": "韩国LG化学",
+      "alias_type": "observed_alias",
+      "confidence": 0.95,
+      "alias_norm": "韩国lg化学"
+    },
+    {
+      "company_id": "cmp_ext_002",
+      "alias": "Samsung SDI",
+      "alias_type": "english_name",
+      "confidence": 0.99,
+      "alias_norm": "samsungsdi"
+    },
+    {
+      "company_id": "cmp_ext_002",
+      "alias": "三星SDI",
+      "alias_type": "short_name",
+      "confidence": 0.99,
+      "alias_norm": "三星sdi"
+    },
+    {
+      "company_id": "cmp_ext_002",
+      "alias": "三星SDI株式会社",
+      "alias_type": "observed_alias",
+      "confidence": 0.95,
+      "alias_norm": "三星sdi株式会社"
+    },
+    {
+      "company_id": "cmp_ext_003",
+      "alias": "Amperex Technology Limited",
+      "alias_type": "english_name",
+      "confidence": 0.99,
+      "alias_norm": "amperextechnologylimited"
+    },
+    {
+      "company_id": "cmp_ext_003",
+      "alias": "ATL",
+      "alias_type": "short_name",
+      "confidence": 0.99,
+      "alias_norm": "atl"
+    },
+    {
+      "company_id": "cmp_ext_003",
+      "alias": "宁德新能源",
+      "alias_type": "short_name",
+      "confidence": 0.99,
+      "alias_norm": "宁德新能源"
+    },
+    {
+      "company_id": "cmp_ext_003",
+      "alias": "宁德新能源科技",
+      "alias_type": "short_name",
+      "confidence": 0.95,
+      "alias_norm": "宁德新能源科技"
+    },
+    {
+      "company_id": "cmp_ext_003",
+      "alias": "宁德新能源科技有限公司",
+      "alias_type": "historical_name",
+      "confidence": 0.99,
+      "alias_norm": "宁德新能源科技"
+    },
+    {
+      "company_id": "cmp_ext_004",
+      "alias": "力神",
+      "alias_type": "short_name",
+      "confidence": 0.9,
+      "alias_norm": "力神"
+    },
+    {
+      "company_id": "cmp_ext_004",
+      "alias": "天津力神",
+      "alias_type": "short_name",
+      "confidence": 0.99,
+      "alias_norm": "天津力神"
+    },
+    {
+      "company_id": "cmp_ext_004",
+      "alias": "天津力神电池",
+      "alias_type": "short_name",
+      "confidence": 0.95,
+      "alias_norm": "天津力神电池"
+    },
+    {
+      "company_id": "cmp_ext_005",
+      "alias": "厦钨",
+      "alias_type": "short_name",
+      "confidence": 0.9,
+      "alias_norm": "厦钨"
+    },
+    {
+      "company_id": "cmp_ext_005",
+      "alias": "厦门钨业",
+      "alias_type": "short_name",
+      "confidence": 0.99,
+      "alias_norm": "厦门钨业"
+    },
+    {
+      "company_id": "cmp_ext_006",
+      "alias": "鹏辉",
+      "alias_type": "short_name",
+      "confidence": 0.9,
+      "alias_norm": "鹏辉"
+    },
+    {
+      "company_id": "cmp_ext_006",
+      "alias": "鹏辉能源",
+      "alias_type": "short_name",
+      "confidence": 0.99,
+      "alias_norm": "鹏辉能源"
+    },
+    {
+      "company_id": "cmp_ext_007",
+      "alias": "捷威动力",
+      "alias_type": "short_name",
+      "confidence": 0.99,
+      "alias_norm": "捷威动力"
+    },
+    {
+      "company_id": "cmp_ext_008",
+      "alias": "比克动力",
+      "alias_type": "observed_alias",
+      "confidence": 0.9,
+      "alias_norm": "比克动力"
+    },
+    {
+      "company_id": "cmp_ext_008",
+      "alias": "比克电池",
+      "alias_type": "short_name",
+      "confidence": 0.98,
+      "alias_norm": "比克电池"
+    },
+    {
+      "company_id": "cmp_ext_008",
+      "alias": "深圳比克",
+      "alias_type": "short_name",
+      "confidence": 0.98,
+      "alias_norm": "深圳比克"
+    },
+    {
+      "company_id": "cmp_ext_009",
+      "alias": "万向集团",
+      "alias_type": "observed_alias",
+      "confidence": 0.85,
+      "alias_norm": "万向"
+    },
+    {
+      "company_id": "cmp_ext_009",
+      "alias": "万向一二三",
+      "alias_type": "short_name",
+      "confidence": 0.99,
+      "alias_norm": "万向一二三"
+    },
+    {
+      "company_id": "cmp_ext_010",
+      "alias": "欣旺达",
+      "alias_type": "short_name",
+      "confidence": 0.99,
+      "alias_norm": "欣旺达"
+    },
+    {
+      "company_id": "cmp_ext_010",
+      "alias": "欣旺达电子",
+      "alias_type": "short_name",
+      "confidence": 0.95,
+      "alias_norm": "欣旺达电子"
+    },
+    {
+      "company_id": "cmp_ext_011",
+      "alias": "蜂巢能源",
+      "alias_type": "short_name",
+      "confidence": 0.99,
+      "alias_norm": "蜂巢能源"
+    },
+    {
+      "company_id": "cmp_ext_012",
+      "alias": "孚能",
+      "alias_type": "short_name",
+      "confidence": 0.9,
+      "alias_norm": "孚能"
+    },
+    {
+      "company_id": "cmp_ext_012",
+      "alias": "孚能科技",
+      "alias_type": "short_name",
+      "confidence": 0.99,
+      "alias_norm": "孚能科技"
+    },
+    {
+      "company_id": "cmp_ext_013",
+      "alias": "瑞浦兰钧",
+      "alias_type": "short_name",
+      "confidence": 0.99,
+      "alias_norm": "瑞浦兰钧"
+    },
+    {
+      "company_id": "cmp_ext_013",
+      "alias": "瑞浦能源",
+      "alias_type": "observed_alias",
+      "confidence": 0.98,
+      "alias_norm": "瑞浦能源"
+    },
+    {
+      "company_id": "cmp_ext_014",
+      "alias": "南都电池",
+      "alias_type": "observed_alias",
+      "confidence": 0.98,
+      "alias_norm": "南都电池"
+    },
+    {
+      "company_id": "cmp_ext_014",
+      "alias": "南都电源",
+      "alias_type": "short_name",
+      "confidence": 0.98,
+      "alias_norm": "南都电源"
+    },
+    {
+      "company_id": "cmp_ext_015",
+      "alias": "振华新材",
+      "alias_type": "short_name",
+      "confidence": 0.99,
+      "alias_norm": "振华新材"
+    },
+    {
+      "company_id": "cmp_ext_016",
+      "alias": "天津巴莫",
+      "alias_type": "short_name",
+      "confidence": 0.99,
+      "alias_norm": "天津巴莫"
+    },
+    {
+      "company_id": "cmp_ext_018",
+      "alias": "上汽集团",
+      "alias_type": "short_name",
+      "confidence": 0.99,
+      "alias_norm": "上汽"
+    },
+    {
+      "company_id": "cmp_ext_019",
+      "alias": "Panasonic",
+      "alias_type": "english_name",
+      "confidence": 0.95,
+      "alias_norm": "panasonic"
+    },
+    {
+      "company_id": "cmp_ext_019",
+      "alias": "松下",
+      "alias_type": "short_name",
+      "confidence": 0.95,
+      "alias_norm": "松下"
+    },
+    {
+      "company_id": "cmp_ext_020",
+      "alias": "Murata",
+      "alias_type": "english_name",
+      "confidence": 0.95,
+      "alias_norm": "murata"
+    },
+    {
+      "company_id": "cmp_ext_020",
+      "alias": "村田",
+      "alias_type": "short_name",
+      "confidence": 0.95,
+      "alias_norm": "村田"
+    },
+    {
+      "company_id": "cmp_ext_021",
+      "alias": "Tesla",
+      "alias_type": "english_name",
+      "confidence": 0.99,
+      "alias_norm": "tesla"
+    },
+    {
+      "company_id": "cmp_ext_021",
+      "alias": "特斯拉",
+      "alias_type": "short_name",
+      "confidence": 0.99,
+      "alias_norm": "特斯拉"
+    },
+    {
+      "company_id": "cmp_ext_022",
+      "alias": "塔力森",
+      "alias_type": "observed_alias",
+      "confidence": 0.95,
+      "alias_norm": "塔力森"
+    },
+    {
+      "company_id": "cmp_ext_022",
+      "alias": "泰利森",
+      "alias_type": "short_name",
+      "confidence": 0.95,
+      "alias_norm": "泰利森"
+    },
+    {
+      "company_id": "cmp_ext_022",
+      "alias": "澳大利亚塔力森公司",
+      "alias_type": "observed_alias",
+      "confidence": 0.95,
+      "alias_norm": "澳大利亚塔力森"
+    },
+    {
+      "company_id": "cmp_ext_023",
+      "alias": "SQM",
+      "alias_type": "short_name",
+      "confidence": 0.99,
+      "alias_norm": "sqm"
+    },
+    {
+      "company_id": "cmp_ext_024",
+      "alias": "Glencore",
+      "alias_type": "english_name",
+      "confidence": 0.99,
+      "alias_norm": "glencore"
+    },
+    {
+      "company_id": "cmp_ext_024",
+      "alias": "嘉能可",
+      "alias_type": "short_name",
+      "confidence": 0.99,
+      "alias_norm": "嘉能可"
+    },
+    {
+      "company_id": "cmp_ext_025",
+      "alias": "TRAFIGURA PTE.LTD",
+      "alias_type": "observed_alias",
+      "confidence": 0.9,
+      "alias_norm": "trafigurapteltd"
+    },
+    {
+      "company_id": "cmp_ext_025",
+      "alias": "托克",
+      "alias_type": "short_name",
+      "confidence": 0.95,
+      "alias_norm": "托克"
+    },
+    {
+      "company_id": "cmp_ext_025",
+      "alias": "荷兰托克",
+      "alias_type": "observed_alias",
+      "confidence": 0.9,
+      "alias_norm": "荷兰托克"
+    },
+    {
+      "company_id": "cmp_ext_026",
+      "alias": "泰丰先行",
+      "alias_type": "short_name",
+      "confidence": 0.98,
+      "alias_norm": "泰丰先行"
+    },
+    {
+      "company_id": "cmp_ext_027",
+      "alias": "腾远钴业",
+      "alias_type": "short_name",
+      "confidence": 0.99,
+      "alias_norm": "腾远钴业"
+    },
+    {
+      "company_id": "cmp_ext_028",
+      "alias": "中冶瑞木",
+      "alias_type": "short_name",
+      "confidence": 0.98,
+      "alias_norm": "中冶瑞木"
+    },
+    {
+      "company_id": "cmp_ext_028",
+      "alias": "瑞木新能源",
+      "alias_type": "observed_alias",
+      "confidence": 0.95,
+      "alias_norm": "瑞木新能源"
+    },
+    {
+      "company_id": "cmp_ext_029",
+      "alias": "SKI",
+      "alias_type": "short_name",
+      "confidence": 0.98,
+      "alias_norm": "ski"
+    },
+    {
+      "company_id": "cmp_ext_029",
+      "alias": "SK Innovation",
+      "alias_type": "english_name",
+      "confidence": 0.98,
+      "alias_norm": "skinnovation"
+    },
+    {
+      "company_id": "cmp_ext_030",
+      "alias": "邦普",
+      "alias_type": "short_name",
+      "confidence": 0.9,
+      "alias_norm": "邦普"
+    },
+    {
+      "company_id": "cmp_ext_030",
+      "alias": "邦普循环",
+      "alias_type": "short_name",
+      "confidence": 0.98,
+      "alias_norm": "邦普循环"
+    },
+    {
+      "company_id": "cmp_ext_031",
+      "alias": "宁波邦普",
+      "alias_type": "short_name",
+      "confidence": 0.98,
+      "alias_norm": "宁波邦普"
+    },
+    {
+      "company_id": "cmp_ext_032",
+      "alias": "湖南邦普",
+      "alias_type": "short_name",
+      "confidence": 0.98,
+      "alias_norm": "湖南邦普"
+    },
+    {
+      "company_id": "cmp_ext_033",
+      "alias": "普莱德",
+      "alias_type": "short_name",
+      "confidence": 0.99,
+      "alias_norm": "普莱德"
+    },
+    {
+      "company_id": "cmp_ext_033",
+      "alias": "北京普莱德",
+      "alias_type": "short_name",
+      "confidence": 0.98,
+      "alias_norm": "北京普莱德"
+    },
+    {
+      "company_id": "cmp_ext_033",
+      "alias": "普莱德新能源电池",
+      "alias_type": "short_name",
+      "confidence": 0.95,
+      "alias_norm": "普莱德新能源电池"
+    },
+    {
+      "company_id": "cmp_ext_034",
+      "alias": "上海时代新能源",
+      "alias_type": "short_name",
+      "confidence": 0.99,
+      "alias_norm": "上海时代新能源"
+    },
+    {
+      "company_id": "cmp_ext_034",
+      "alias": "上海时代新能源科技",
+      "alias_type": "short_name",
+      "confidence": 0.95,
+      "alias_norm": "上海时代新能源科技"
+    },
+    {
+      "company_id": "cmp_ext_035",
+      "alias": "华为公司",
+      "alias_type": "observed_alias",
+      "confidence": 0.9,
+      "alias_norm": "华为"
+    },
+    {
+      "company_id": "cmp_ext_035",
+      "alias": "深圳华为通信技术有限公司",
+      "alias_type": "full_name",
+      "confidence": 0.99,
+      "alias_norm": "深圳华为通信技术"
+    },
+    {
+      "alias": "杉杉新材料",
+      "alias_norm": "杉杉新材料",
+      "company_id": "cmp_sub_001",
+      "alias_type": "observed_short_name",
+      "confidence": 0.9
+    },
+    {
+      "alias": "湖南杉杉",
+      "alias_norm": "湖南杉杉",
+      "company_id": "cmp_sub_001",
+      "alias_type": "observed_short_name",
+      "confidence": 0.9
+    },
+    {
+      "alias": "杉杉能源",
+      "alias_norm": "杉杉能源",
+      "company_id": "cmp_sub_002",
+      "alias_type": "observed_short_name",
+      "confidence": 0.9
+    },
+    {
+      "alias": "湖南杉杉能源",
+      "alias_norm": "湖南杉杉能源",
+      "company_id": "cmp_sub_002",
+      "alias_type": "observed_short_name",
+      "confidence": 0.9
+    },
+    {
+      "alias": "上海杉杉",
+      "alias_norm": "上海杉杉",
+      "company_id": "cmp_sub_004",
+      "alias_type": "observed_short_name",
+      "confidence": 0.9
+    },
+    {
+      "alias": "杉杉新材料科技",
+      "alias_norm": "杉杉新材料科技",
+      "company_id": "cmp_sub_005",
+      "alias_type": "observed_short_name",
+      "confidence": 0.9
+    },
+    {
+      "alias": "杉杉能源宁夏",
+      "alias_norm": "杉杉能源宁夏",
+      "company_id": "cmp_sub_006",
+      "alias_type": "observed_short_name",
+      "confidence": 0.9
+    },
+    {
+      "alias": "宁德锂动力",
+      "alias_norm": "宁德锂动力",
+      "company_id": "cmp_sub_007",
+      "alias_type": "observed_short_name",
+      "confidence": 0.9
+    },
+    {
+      "alias": "宁都赣锋",
+      "alias_norm": "宁都赣锋",
+      "company_id": "cmp_sub_014",
+      "alias_type": "observed_short_name",
+      "confidence": 0.9
+    },
+    {
+      "alias": "赣锋电池科技",
+      "alias_norm": "赣锋电池科技",
+      "company_id": "cmp_sub_016",
+      "alias_type": "observed_short_name",
+      "confidence": 0.9
+    },
+    {
+      "alias": "赣锋锂电",
+      "alias_norm": "赣锋锂电",
+      "company_id": "cmp_sub_017",
+      "alias_type": "observed_short_name",
+      "confidence": 0.9
+    },
+    {
+      "alias": "赣锋锂电科技",
+      "alias_norm": "赣锋锂电科技",
+      "company_id": "cmp_sub_017",
+      "alias_type": "observed_short_name",
+      "confidence": 0.9
+    },
+    {
+      "alias": "赣锋循环科技",
+      "alias_norm": "赣锋循环科技",
+      "company_id": "cmp_sub_018",
+      "alias_type": "observed_short_name",
+      "confidence": 0.9
+    },
+    {
+      "alias": "比亚迪供应链管理",
+      "alias_norm": "比亚迪供应链管理",
+      "company_id": "cmp_sub_019",
+      "alias_type": "observed_short_name",
+      "confidence": 0.9
+    },
+    {
+      "alias": "惠州比亚迪",
+      "alias_norm": "惠州比亚迪",
+      "company_id": "cmp_sub_020",
+      "alias_type": "observed_short_name",
+      "confidence": 0.9
+    },
+    {
+      "alias": "比亚迪锂电池",
+      "alias_norm": "比亚迪锂电池",
+      "company_id": "cmp_sub_021",
+      "alias_type": "observed_short_name",
+      "confidence": 0.9
+    },
+    {
+      "alias": "比亚迪汽车工业",
+      "alias_norm": "比亚迪汽车工业",
+      "company_id": "cmp_sub_023",
+      "alias_type": "observed_short_name",
+      "confidence": 0.9
+    },
+    {
+      "alias": "紫宸",
+      "alias_norm": "紫宸",
+      "company_id": "cmp_sub_024",
+      "alias_type": "observed_short_name",
+      "confidence": 0.9
+    },
+    {
+      "alias": "江苏时代",
+      "alias_norm": "江苏时代",
+      "company_id": "cmp_sub_008",
+      "alias_type": "short_name",
+      "confidence": 0.95
+    },
+    {
+      "alias": "青海时代新能源有限公司",
+      "alias_norm": "青海时代新能源",
+      "company_id": "cmp_sub_026",
+      "alias_type": "full_name_variant",
+      "confidence": 0.95
+    },
+    {
+      "alias": "青海时代",
+      "alias_norm": "青海时代",
+      "company_id": "cmp_sub_026",
+      "alias_type": "short_name",
+      "confidence": 0.9
+    },
+    {
+      "alias": "成都天齐",
+      "alias_norm": "成都天齐",
+      "company_id": "cmp_sub_027",
+      "alias_type": "observed_short_name",
+      "confidence": 0.9
+    },
+    {
+      "alias": "荆门格林美新材料",
+      "alias_norm": "荆门格林美新材料",
+      "company_id": "cmp_sub_028",
+      "alias_type": "observed_short_name",
+      "confidence": 0.9
+    },
+    {
+      "alias": "衢州华友钴新材料",
+      "alias_norm": "衢州华友钴新材料",
+      "company_id": "cmp_sub_029",
+      "alias_type": "observed_short_name",
+      "confidence": 0.9
+    },
+    {
+      "alias": "深圳市科达利",
+      "alias_norm": "深圳市科达利",
+      "company_id": "cmp_ext_036",
+      "alias_type": "short_name",
+      "confidence": 0.95
+    },
+    {
+      "alias": "科达利",
+      "alias_norm": "科达利",
+      "company_id": "cmp_ext_036",
+      "alias_type": "short_name",
+      "confidence": 0.9
+    },
+    {
+      "alias": "瑞福锂业",
+      "alias_norm": "瑞福锂业",
+      "company_id": "cmp_ext_037",
+      "alias_type": "short_name",
+      "confidence": 0.9
+    },
+    {
+      "alias": "司祈曼（上海）化工有限公司",
+      "alias_norm": "司祈曼上海化工",
+      "company_id": "cmp_ext_038",
+      "alias_type": "full_name_variant",
+      "confidence": 0.98
+    },
+    {
+      "alias": "司祈曼",
+      "alias_norm": "司祈曼",
+      "company_id": "cmp_ext_038",
+      "alias_type": "short_name",
+      "confidence": 0.9
+    },
+    {
+      "alias": "富美实（张家港）特殊化学品有限公司",
+      "alias_norm": "富美实张家港特殊化学品",
+      "company_id": "cmp_ext_039",
+      "alias_type": "full_name_variant",
+      "confidence": 0.98
+    },
+    {
+      "alias": "青海东台吉乃尔",
+      "alias_norm": "青海东台吉乃尔",
+      "company_id": "cmp_ext_040",
+      "alias_type": "short_name",
+      "confidence": 0.9
+    },
+    {
+      "alias": "联赢激光",
+      "alias_norm": "联赢激光",
+      "company_id": "cmp_ext_041",
+      "alias_type": "short_name",
+      "confidence": 0.95
+    },
+    {
+      "alias": "湖北亿纬",
+      "alias_norm": "湖北亿纬",
+      "company_id": "cmp_sub_031",
+      "alias_type": "short_name",
+      "confidence": 0.9
+    },
+    {
+      "alias": "松下能源（无锡）有限公司",
+      "alias_norm": "松下能源无锡",
+      "company_id": "cmp_sub_032",
+      "alias_type": "full_name_variant",
+      "confidence": 0.98
+    },
+    {
+      "alias": "松下能源无锡",
+      "alias_norm": "松下能源无锡",
+      "company_id": "cmp_sub_032",
+      "alias_type": "short_name",
+      "confidence": 0.9
+    },
+    {
+      "alias": "广东天劲新能源",
+      "alias_norm": "广东天劲新能源",
+      "company_id": "cmp_ext_042",
+      "alias_type": "short_name",
+      "confidence": 0.9
+    },
+    {
+      "alias": "金辉锂业",
+      "alias_norm": "金辉锂业",
+      "company_id": "cmp_ext_043",
+      "alias_type": "short_name",
+      "confidence": 0.9
+    },
+    {
+      "alias": "四川雅化锂业",
+      "alias_norm": "四川雅化锂业",
+      "company_id": "cmp_sub_033",
+      "alias_type": "short_name",
+      "confidence": 0.9
+    }
+  ]
+}
